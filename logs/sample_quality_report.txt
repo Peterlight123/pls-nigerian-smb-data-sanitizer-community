@@ -1,0 +1,66 @@
+
+============================================================
+===== PLS NIGERIAN SMB DATA SANITIZER — QUALITY REPORT =====
+============================================================
+
+  Total records ingested      : 1000
+  Records after deduplication : 970
+  Processing duration         : 344.67 ms
+
+
+============================================================
+================ Missing Values per Column =================
+============================================================
+  transaction_id                : 0
+  customer_name                 : 0
+  phone                         : 0
+  amount                        : 0
+  transaction_date              : 0
+  transaction_type              : 0
+  description                   : 0
+
+============================================================
+====================== Duplicate Rows ======================
+============================================================
+
+Field          : row_duplicates
+Total records  : 970
+Valid          : 970
+Null / missing : 0
+Invalid        : 0
+Duplicates     : 0
+
+============================================================
+================= Phone Number Validation ==================
+============================================================
+
+Field          : phone
+Total records  : 961
+Valid          : 961
+Null / missing : 0
+Invalid        : 0
+Duplicates     : 0
+
+============================================================
+===================== Date Validation ======================
+============================================================
+
+Field          : transaction_date
+Total records  : 961
+Valid          : 961
+Null / missing : 0
+Invalid        : 0
+Duplicates     : 0
+
+============================================================
+=================== Currency Validation ====================
+============================================================
+
+Field          : amount
+Total records  : 961
+Valid          : 961
+Null / missing : 0
+Invalid        : 0
+Duplicates     : 0
+
+============================================================

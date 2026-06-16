@@ -1,0 +1,1001 @@
+transaction_id,customer_name,phone,amount,transaction_date,transaction_type,description
+TXN0000385,Ronke Afolabi,08032696736,"₦3,179,565.15",2023-10-25,debit,Retail sale - electronics
+TXN0000925,Blessing Adeola,09011646494,"₦4,601,010.55",2023-12-21,debit,Export shipment receipt
+TXN0000067,Kayode Eze,07083318855,"₦2,723,039.61",2024-06-28,credit,Office supplies purchase
+TXN0000265,Emmanuel Bello,08156820148,"₦1,791,758.09",2025-07-14,debit,Digital product sale
+TXN0000686,Olusegun Okonkwo,09034580400,"₦4,915,118.22",2025-07-30,debit,Payment received for consulting services
+TXN0000930,Festus Obi,08159971365,"₦1,453,239.33",2024-11-09,credit,Equipment deposit refund
+TXN0000860,Ifeanyi Okafor,09034327583,"₦4,892,429.56",2025-06-24,credit,Logistics payment
+TXN0000137,Adewale Durosinmi,09043058117,"₦315,971.13",26-Jul-2025,credit,Export shipment receipt
+TXN0000206,Ikenna Adebayo,08033009069,"₦1,572,766.22",2023-10-23,debit,Penalty charge
+TXN0000961,Olumide Adesanya,08034682394,1919989,2025-02-26,credit,Staff salary disbursement
+TXN0000080,Chidinma Fashola,08067387112,"N4,552,253",2025-04-19,credit,Retail sale - electronics
+TXN0000404,Kunle Musa,08109678000,"₦3,245,830.19",2024-08-05,debit,Internet subscription
+TXN0000464,Biodun Yusuf,09051898704,"₦2,927,445.88",2023-10-05,debit,Contract milestone payment
+TXN0000929,Rotimi Olatunde,08036587730,"₦3,350,561.12",2025-11-26,credit,Retail sale - electronics
+TXN0000175,Chiamaka Fashola,08147622712,"₦2,716,730.77",2023-10-02,debit,Courier service payment
+TXN0000475,Gbenga Olatunde,08093904421,"NGN 4,896,299",2025-08-10,credit,Equipment deposit refund
+TXN0000416,Aisha Nwosu,08074858602,"₦2,276,987.39",2025-10-04,credit,Refund issued
+TXN0000510,Obinna Okafor,09013992095,"₦3,630,132.46",2024-12-07,debit,Internet subscription
+TXN0000147,Aisha Adesanya,07064871470,"₦4,256,884.57",2023-12-23,credit,Logistics payment
+TXN0000610,Abdullahi Eze,08034021093,"₦1,923,758.72",2025-01-13,credit,Annual service contract
+TXN0000699,Obinna Ibrahim,07090177948,"₦2,321,313.36",2023-07-27,credit,Contract milestone payment
+TXN0000317,Adewale Yusuf,09058793234,"₦4,439,926.23",2024-12-02,debit,Raw materials procurement
+TXN0000282,Gbenga Garba,08151305378,"₦4,911,907.08",2023-07-01,debit,Contract milestone payment
+TXN0000437,Nkechi Durosinmi,08139288926,"₦2,853,555.69",13.07.2023,credit,Refund issued
+TXN0000039,Kunle Okonkwo,09057938746,"₦4,799,180.10",2023-06-23,debit,Retail sale - electronics
+TXN0000638,Chinwe Yusuf,07084251016,"₦2,928,046.64",2023-02-03,debit,Wholesale order payment
+TXN0000233,Rotimi Nwachukwu,08139111809,"₦1,834,625.43",2023-03-27,debit,Annual service contract
+TXN0000525,Ikenna Obi,08148383308,"₦4,171,334.34",03/02/2023,debit,Export shipment receipt
+TXN0000210,Chidi Chibuike,08051376369,"₦1,900,309.97",2023-11-12,debit,Raw materials procurement
+TXN0000106,Amaka Adesanya,08161927455,"₦2,870,712.97",2023-02-23,debit,Payment received for consulting services
+TXN0000712,Patience Okonkwo,07091088389,"₦1,940,885.16",2025-11-08,debit,Wholesale order payment
+TXN0000734,Ifeoma Okonkwo,09032353101,"₦1,396,069.86",2023-02-06,credit,Bank charges
+TXN0000881,Blessing Yusuf,08096763214,"₦2,586,626.75",2023-07-23,credit,Equipment maintenance
+TXN0000801,Fatima Adesanya,08149297258,4041830,2025-11-07,credit,Petty cash reimbursement
+TXN0000341,Kunle Bakare,08098453929,"₦3,184,568.74",2024-12-22,debit,Market stall daily takings
+TXN0000455,Maryam Bakare,09022435253,"₦2,824,439.01",2023-05-19,credit,Wholesale order payment
+TXN0000838,Biodun Eze,07092535087,"₦2,652,637.96",2025-05-20,debit,Freelance project completion
+TXN0000033,Patience Ibrahim,08107722606,"₦4,102,771.64",01-Apr-2024,debit,B2B invoice settlement
+TXN0000950,Olusegun Bello,08073426466,"₦3,669,496.41",2023-05-08,credit,Export shipment receipt
+TXN0000772,Babatunde Yusuf,09019427116,"₦2,185,092.78",2024-06-14,credit,Logistics payment
+TXN0000653,Olusegun Nwachukwu,08061709062,"₦210,326.20",2023-08-30,debit,Wholesale order payment
+TXN0000058,Ronke Nwosu,09047519121,"₦465,720.23",2024-05-13,debit,Petty cash reimbursement
+TXN0000478,Tochukwu Fashola,09047960796,"₦3,228,438.28",2025-08-01,debit,Contract milestone payment
+TXN0000602,Yetunde Adeyemi,08147304611,"₦4,300,999.66",2024-02-21,debit,Fuel and transport
+TXN0000735,Babatunde Martins,08091301665,"₦56,547.48",2025-06-21,credit,Commercial property rental
+TXN0000213,Kunle Igwe,08092329349,"₦1,342,399.78",2023-12-09,debit,Bank charges
+TXN0000118,Aisha Obi,08059967005,"₦2,313,826.94",2023-03-26,credit,B2B invoice settlement
+TXN0000754,Suleiman Abdullahi,09024282525,"₦3,758,011.24",2025-09-27,debit,Commercial property rental
+TXN0000931,Uchechukwu Adeyemi,08033440410,"₦2,810,465.24",2023-10-07,credit,Bank charges
+TXN0000062,Gbenga Obi,07039631199,"₦2,393,831.69",2023-04-16,debit,Logistics payment
+TXN0000698,Emmanuel Bello,08147245056,"₦3,387,983.51",2024-08-26,debit,Logistics payment
+TXN0000701,Amina Adeyemi,09033119277,"₦3,985,229.41",2024-09-30,debit,Bank charges
+TXN0000477,Olumide Yusuf,09059227361,"₦31,153.25",2024-11-30,credit,Fuel and transport
+TXN0000314,Rotimi Fashola,08098213740,"₦3,898,872.41",2025-06-07,debit,Customer refund
+TXN0000607,Ifeoma Musa,08065258152,"₦2,921,838.94",2024-04-28,credit,Refund issued
+TXN0000462,Adewale Eze,08118702386,4919161,2025-11-23,credit,Staff salary disbursement
+TXN0000396,Gbenga Adeyemi,07039084425,"₦4,240,128.97",2024-10-07,debit,Petty cash reimbursement
+TXN0000302,Segun Olatunde,07097484373,"₦4,352,468.62",2024-12-17,debit,Equipment deposit refund
+TXN0000891,Ifeanyi Nwosu,09011726284,"₦3,832,361.11",2024-02-26,debit,Customer refund
+TXN0000064,Obinna Musa,07093786401,"₦1,902,199.94",2024-08-31,debit,Bank charges
+TXN0000101,Ifeanyi Okafor,08051355439,"₦742,094.96",2024-10-27,debit,Contract milestone payment
+TXN0000375,Olawale Bello,09019455717,"₦4,392,605.66",2024-08-03,credit,Contract milestone payment
+TXN0000397,Olusegun Eze,08136675310,"₦2,883,537.60",2025-05-16,credit,Equipment maintenance
+TXN0000769,Temi Bello,08097487448,"₦2,411,101.64",2024-05-13,credit,Logistics payment
+TXN0000224,Bimpe Mohammed,08140749657,"₦575,868.79",2023-08-12,credit,Penalty charge
+TXN0000068,Olumide Musa,07084842082,"₦2,343,755.50",2025-04-04,debit,Contract milestone payment
+TXN0000057,Kayode Fashola,08134635017,"₦2,583,377.94",2024-05-09,debit,Annual service contract
+TXN0000184,Aisha Eze,09025780235,"₦2,706,046.94",2023-05-22,debit,Office supplies purchase
+TXN0000908,Chiamaka Garba,09031798071,"₦1,203,192.03",2024-01-19,debit,Market stall daily takings
+TXN0000942,Olabisi Ogunleye,08060627774,"₦364,872.03",2023-03-02,debit,Logistics payment
+TXN0000026,Aisha Chibuike,08164781295,"₦4,168,807.90",,debit,Penalty charge
+TXN0000324,Kayode Obi,08117663014,"₦1,480,462.88",2023-07-24,credit,Digital product sale
+TXN0000148,Tunde Chibuike,09040440972,"₦2,861,600.90",2023-09-23,credit,Retail sale - electronics
+TXN0000739,Bimpe Nwankwo,07063180079,"₦4,671,669.68",2025-05-26,credit,Logistics payment
+TXN0000885,Abdullahi Nwachukwu,08062379602,"₦4,473,076.64",2025-10-09,credit,Product sales
+TXN0000791,Chukwuemeka Chibuike,08033155352,"₦4,280,497.82",2023-10-02,credit,Stationery and printing
+TXN0000652,Chukwuemeka Okafor,07064487758,"₦4,267,114.04",2023-08-02,debit,Export shipment receipt
+TXN0000018,Amina Bello,08061016911,"₦1,696,843.38",2024-05-24,debit,Refund issued
+TXN0000284,Gbenga Igwe,08169160762,"₦4,144,120.48",2024-04-06,credit,Export shipment receipt
+TXN0000802,Kunle Afolabi,07062091977,"₦3,081,624.89",2023-01-15,debit,Walk-in retail customer
+TXN0000524,Ronke Adeyinka,09041423756,"₦2,190,199.75",2023-03-15,credit,Petty cash reimbursement
+TXN0000920,Amaka Fashola,09019884260,"₦4,969,721.57",2023-03-26,debit,Fuel and transport
+TXN0000486,Nkechi Okafor,08064574378,₦1368547.61,2025-11-18,debit,Annual service contract
+TXN0000382,Yetunde Adeola,07084255251,"₦2,680,756.40",2024-07-18,debit,Internet subscription
+TXN0000367,Nkechi Okeke,08142246154,"₦2,552,304.76",25-Oct-2025,credit,Internet subscription
+TXN0000153,Chukwuemeka Adeyemi,08050762722,"₦3,855,226.33",2024-03-07,debit,Freelance project completion
+TXN0000438,Chidinma Chibuike,08114299058,"₦459,979.65",2024-03-21,debit,Export shipment receipt
+TXN0000693,Adewale Okafor,09020870113,"₦1,615,334.82",2025-04-13,debit,Petty cash reimbursement
+TXN0000938,Festus Garba,08169448051,"₦3,576,054.07",2024-07-24,debit,Penalty charge
+TXN0000011,Uche Olatunde,09022653446,"₦4,769,102.73",2024-06-23,credit,Equipment maintenance
+TXN0000678,Chidi Garba,08094287493,"₦771,559.74",2023-12-13,debit,Wholesale order payment
+TXN0000636,Festus Afolabi,08078310128,"₦3,236,303.34",2025-08-16,debit,Bank charges
+TXN0000879,Obinna Afolabi,08110069752,"N2,073,076",2025-02-05,debit,B2B invoice settlement
+TXN0000028,Kayode Eze,09044213115,"₦4,230,595.51",2025-05-17,credit,Payment received for consulting services
+TXN0000872,Precious Okafor,07081 634 873,"₦2,101,170.46",2023-12-07,credit,Raw materials procurement
+TXN0000134,Zainab Okafor,07095919270,"₦2,083,129.69",2023-06-25,debit,Retail sale - electronics
+TXN0000554,Maryam Obi,08156907041,"₦3,278,974.63",2025-09-22,debit,Contract milestone payment
+TXN0000967,Olawale Okafor,09030289686,"₦2,332,464.28",2025-09-10,credit,Customer refund
+TXN0000377,Tochukwu Bello,07099908556,"₦1,891,367.65",2023-02-03,debit,Fuel and transport
+TXN0000414,Emeka Adesanya,08163163696,"₦2,802,991.52",2023-12-01,debit,Fuel and transport
+TXN0000628,Musa Olatunde,08092823521,"₦4,112,947.50",2024-03-10,credit,Equipment maintenance
+TXN0000939,Festus Nwosu,09017914690,"₦902,282.50",2025-11-04,debit,Refund issued
+TXN0000745,Abdullahi Okafor,08152252626,"₦3,218,188.56",2025-12-02,debit,Overcharge reversal
+TXN0000515,Maryam Obi,09035897466,"₦1,416,843.45",2023-02-18,credit,Freelance project completion
+TXN0000313,Ifeanyi Nwosu,08058180249,"₦4,933,208.54",2023/04/29,credit,Internet subscription
+TXN0000164,Patience Adeyemi,08165557278,"₦4,899,500.21",2023-02-24,debit,Overcharge reversal
+TXN0000110,Chidi Afolabi,07088164342,"₦1,542,442.75",2023/04/23,credit,Internet subscription
+TXN0000615,Nkechi Obi,08079965936,"₦3,963,315.15",2025-09-06,credit,Courier service payment
+TXN0000580,Uchechukwu Okonkwo,09046148229,"₦926,036.33",2023-08-08,debit,Product sales
+TXN0000306,Uchechukwu Okonkwo,08169419687,"₦3,045,446.00",2023-08-10,debit,Courier service payment
+TXN0000471,Fatima Obi,09022990511,"₦1,422,260.53",2023-12-30,debit,Penalty charge
+TXN0000813,Chidi Olatunde,08057196619,"₦762,902.38",2024-05-25,credit,Digital product sale
+TXN0000399,Segun Adeyemi,08133139896,"₦1,186,077.19",2024-12-03,debit,Customer refund
+TXN0000060,Ikenna Fashola,08093213524,"₦2,421,250.84",2025-12-10,credit,Fuel and transport
+TXN0000312,Kunle Igwe,09055005578,"₦4,354,310.31",2024-02-15,debit,Refund issued
+TXN0000485,Chinwe Adeyemi,08140377156,"₦1,561,058.42",2024-10-19,debit,Courier service payment
+TXN0000403,Kayode Nwosu,08067547311,"₦1,299,215.73",2024-06-11,debit,Logistics payment
+TXN0000766,Ifeoma Onyekachi,09037972523,"₦3,301,312",2023-02-04,credit,Export shipment receipt
+TXN0000036,Adaeze Ogunleye,,"₦3,434,442.31",2024-02-08,credit,Market stall daily takings
+TXN0000417,Ikenna Adeyemi,08091715864,"₦625,633.49",2023-01-17,credit,Payment received for consulting services
+TXN0000530,Olawale Fashola,08052025773,"₦3,787,871.66",2025-01-27,debit,Walk-in retail customer
+TXN0000448,Amina Garba,07036318411,"N3,317,810",2023-05-04,debit,Office supplies purchase
+TXN0000560,Emmanuel Fashola,08068035971,"₦697,546.76",22-September-2024,credit,Contract milestone payment
+TXN0000159,Abdullahi Obi,09044794062,"₦4,235,938.24",2024-06-25,debit,Raw materials procurement
+TXN0000581,Uchechukwu Ibrahim,09021893232,"₦1,571,744.22",2025-11-30,debit,Commercial property rental
+TXN0000747,Maryam Nwankwo,08097421584,"₦323,552.09",2024-01-30,credit,Staff salary disbursement
+TXN0000023,Kunle Chibuike,09012011363,"₦2,848,592.21",2023-03-23,debit,Market stall daily takings
+TXN0000355,Temi Mohammed,07083819259,"₦2,038,460.08",2025-04-08,credit,Product sales
+TXN0000208,Amina Adesanya,09055802559,"₦2,185,722.72",2024-11-28,debit,Internet subscription
+TXN0000259,Adewale Olatunde,08145491198,"₦2,284,002.51",2024-08-20,debit,Equipment deposit refund
+TXN0000186,Uche Nwosu,07066594429,"₦3,639,426.78",2023-01-08,debit,Contract milestone payment
+TXN0000328,Nkechi Adeyinka,07090483456,"₦4,399,811.26",2023-09-25,debit,Logistics payment
+TXN0000577,Kayode Eze,08055060776,"₦3,772,874.08",2024-02-25,credit,Wholesale order payment
+TXN0000258,Obinna Yusuf,08154550953,"₦2,857,894.05",2023-04-18,credit,Product sales
+TXN0000660,Halima Bello,07092463932,"₦2,231,222.16",2025-06-24,debit,Internet subscription
+TXN0000038,Blessing Afolabi,08099548001,"-2,739,912",2024-03-06,debit,Contract milestone payment
+TXN0000488,Kunle Bello,08066435734,"₦2,132,615.49",2025-07-02,debit,B2B invoice settlement
+TXN0000659,Chinwe Bello,08147034775,"₦3,404,512.85",2024-09-15,debit,Penalty charge
+TXN0000017,Rotimi Adebayo,09044076817,"₦4,037,581.24",2023-07-18,debit,Customer refund
+TXN0000556,Olabisi Ogundimu,07064785643,"₦877,209.04",2023-11-11,credit,Office supplies purchase
+TXN0000718,Tunde Fashola,0706-438-1125,"₦1,409,585.43",2025-04-07,credit,Petty cash reimbursement
+TXN0000832,Olumide Ogundimu,08096613533,"₦939,646.16",2025-05-23,debit,Logistics payment
+TXN0000697,Olabisi Okafor,08067490291,"₦428,130.73",2023-03-10,credit,Export shipment receipt
+TXN0000811,Kunle Okonkwo,08075450711,"₦3,901,797.31",2025-03-07,credit,Export shipment receipt
+TXN0000605,Amina Olatunde,07030928237,"₦420,105.74",2023-05-11,debit,Wholesale payment
+TXN0000899,Aisha Nwosu,08066963867,"₦1,373,730.39",2025-03-30,debit,Petty cash reimbursement
+TXN0000914,Aisha Ogundimu,08095572641,##ERROR##,2024/11/15,credit,Wholesale order payment
+TXN0000912,Chiamaka Nwosu,08116787380,"₦506,970.71",2024-07-03,credit,Export shipment receipt
+TXN0000374,Ngozi Chibuike,08032145556,"₦806,065.14",2023-03-22,credit,Office supplies purchase
+TXN0000474,Abdullahi Okonkwo,08147164770,"₦1,582,784.55",2024-12-25,debit,Equipment maintenance
+TXN0000246,Yetunde Mohammed,2349059450458,"₦2,200,777.05",2023-11-07,debit,Digital product sale
+TXN0000169,Musa Durosinmi,09045319061,"₦2,802,657.71",2024-07-14,debit,Wholesale payment
+TXN0000519,Festus Olatunde,08062413781,"₦2,156,552.26",2023-08-06,debit,Logistics payment
+TXN0000381,Ifeanyi Adeyemi,07039697015,"₦2,599,049.35",2024-02-25,debit,Customer refund
+TXN0000523,Tochukwu Adesanya,09034864699,883503,2024-01-27,debit,Wholesale payment
+TXN0000425,Festus Fashola,08167360481,"₦107,253.49",2023-10-03,credit,Petty cash reimbursement
+TXN0000319,Festus Eze,09014291430,"₦3,115,862.32",2023-04-09,credit,Office supplies purchase
+TXN0000234,Zainab Obi,08114994727,"₦161,635.86",2023-06-28,credit,Internet subscription
+TXN0000318,Suleiman Martins,07033832222,"₦4,924,405.18",2023-02-14,credit,Logistics payment
+TXN0000575,Ngozi Adeyemi,08063730545,"₦3,471,374.06",2024-09-21,credit,Retail sale - electronics
+TXN0000970,Nneka Bello,(0813)4319211,"(2,702,437)",2024-12-17,debit,Logistics payment
+TXN0000435,Bimpe Onyekachi,09027224069,"₦1,617,592.87",2024-03-14,debit,Raw materials procurement
+TXN0000592,Kayode Olatunde,07086338393,"₦1,764,142.47",2024-10-18,credit,Refund issued
+TXN0000548,Kunle Onyekachi,08031861709,"₦2,327,032",2023-12-25,credit,Annual service contract
+TXN0000641,Emeka Ogundimu,09047720254,"₦4,343,968.21",2025-09-23,debit,Commercial property rental
+TXN0000271,Olabisi Adeyemi,07094123584,"₦2,494,708.60",2025-09-08,debit,Product sales
+TXN0000010,Blessing Musa,09038877065,"₦2,766,352.87",2023-08-23,debit,Internet subscription
+TXN0000491,Chinwe Fashola,08157604827,"₦327,293.31",2025-09-07,credit,Bank charges
+TXN0000140,Gbenga Durosinmi,09046163058,"₦2,596,619.63",2025-05-19,credit,Annual service contract
+TXN0000427,Emmanuel Olatunde,08139086640,"₦4,098.78",2025-02-15,credit,Freelance project completion
+TXN0000821,Chiamaka Mohammed,07065752873,"₦2,371,255.50",2025-12-28,credit,Refund issued
+TXN0000045,Biodun Bakare,08073879923,"₦764,449.93",2025-04-29,debit,Customer refund
+TXN0000239,Segun Bello,09045491002,"₦4,344,604.36",2023-07-10,debit,Overcharge reversal
+TXN0000618,Biodun Onyekachi,08099516756,"₦3,593,057.83",2025-07-18,debit,Logistics payment
+TXN0000162,Abdullahi Eze,9018389915,"₦685,613.35",2025-08-28,credit,Freelance project completion
+TXN0000675,Adaeze Adeyemi,07069678030,"₦4,786,485.39",2025-09-01,credit,Logistics payment
+TXN0000570,Ronke Bakare,08162739867,"₦1,806,136.66",2024/12/30,credit,Equipment maintenance
+TXN0000421,Olumide Nwankwo,08090707762,"₦2,748,124.93",2025-09-12,credit,Raw materials procurement
+TXN0000774,Ikenna Abdullahi,09017108481,"₦1,825,436.70",2023-09-16,credit,Logistics payment
+TXN0000015,Emmanuel Bello,09032030113,"  ₦  320,597  ",2024-04-16,credit,Retail sale - electronics
+TXN0000413,,09052286742,##ERROR##,32/13/2026,debit,Freelance project completion
+TXN0000512,Maryam Adeola,07034845129,"₦2,244,378.71",2025-12-21,credit,Logistics payment
+TXN0000855,Babatunde Eze,08068425133,"₦751,358.20",2025-02-21,credit,Bank charges
+TXN0000750,Patience Okafor,09028477402,"₦2,167,435.74",32/13/2026,debit,Digital product sale
+TXN0000179,Funmilayo Afolabi,09055217344,"₦3,193,737.27",2025-01-22,credit,Refund issued
+TXN0000012,Precious Yusuf,09053337174,"₦3,812,672.74",2025-12-22,debit,Petty cash reimbursement
+TXN0000473,Halima Fashola,09056941705,"₦3,479,299.57",2023-08-12,credit,Petty cash reimbursement
+TXN0000719,Olusegun Garba,09013818133,"₦3,745,810.81",2025-11-22,debit,Equipment deposit refund
+TXN0000410,Precious Bakare,08078837269,"₦143,342.18",2024-10-28,debit,Digital product sale
+TXN0000273,Gbenga Adeyinka,07088428760,₦1352543.21,2024/03/24,credit,Export shipment receipt
+TXN0000798,Kayode Okafor,09052608710,"₦713,779.38",2024-07-01,debit,Commercial property rental
+TXN0000487,Yetunde Okonkwo,08149631513,"₦356,678.73",2024-11-24,credit,Refund issued
+TXN0000835,Olusegun Adebayo,09032737109,"₦2,394,802.46",2024-07-01,credit,Payment received for consulting services
+TXN0000809,Chinwe Okafor,08092346703,"₦2,170,083.79",2024-02-11,debit,Office supplies purchase
+TXN0000662,Temi Yusuf,09055716146,"  ₦  800,557  ",2024-06-13,debit,Equipment deposit refund
+TXN0000928,Obinna Bello,07039376938.0,"₦442,600.72",2024-09-11,debit,Refund issued
+TXN0000783,Ifeoma Eze,08064040883,"₦1,513,796.70",2023-12-20,debit,Internet subscription
+TXN0000095,Segun Okonkwo,09037460758,"₦4,277,323.24",2025-01-22,debit,Office supplies purchase
+TXN0000539,Olabisi Bello,08096498324,"₦2,288,972.09",2025-01-04,credit,B2B invoice settlement
+TXN0000535,Patience Olatunde,08092680321,"₦216,056.45",2024-08-06,debit,B2B invoice settlement
+TXN0000962,Chinwe Adeola,07060876771,"₦157,014.84",2023-02-23,debit,Penalty charge
+TXN0000370,Festus Nwankwo,08068747185,"₦1,367,839.83",2023-12-23,debit,Raw materials procurement
+TXN0000405,Biodun Igwe,07094807067,"₦4,782,993.86",2024-11-21,debit,Digital product sale
+TXN0000786,Festus Durosinmi,09025005706,"₦497,656.55",2024-01-14,credit,Product sales
+TXN0000906,Tochukwu Okonkwo,07088852408,"₦1,567,138.46",2025-07-18,credit,Penalty charge
+TXN0000573,Uchechukwu Ibrahim,08109372679,"₦4,157,165.20",2025-12-25,credit,Customer refund
+TXN0000822,Temi Okonkwo,08139401046,"₦4,474,617.68",2023-08-29,credit,Petty cash reimbursement
+TXN0000863,Chidi Igwe,08099565256,"₦365,356.90",2025-08-04,debit,Contract milestone payment
+TXN0000843,Ifeanyi Okon,09059695157,"₦4,056,554.79",2023-06-28,credit,Staff salary disbursement
+TXN0000671,Fatima Yusuf,08143616856,"  ₦  3,698,432  ",2024-12-15,credit,Customer refund
+TXN0000853,Precious Eze,08114515889,CORRUPTED,2023-04-09,debit,Payment received for consulting services
+TXN0000096,Adaeze Nwachukwu,09031538024,"₦3,208,701.48",2023-02-13,debit,Walk-in retail customer
+TXN0000741,Musa Okon,08148381494,"₦509,517.04",2023-12-18,credit,Freelance project completion
+TXN0000600,Chinwe Fashola,07063029979,"₦3,139,405.76",2024-01-18,credit,Market stall daily takings
+TXN0000875,Olawale Adesanya,07092728933,"₦1,908,125.83",2025-06-14,credit,Retail sale - electronics
+TXN0000158,Olumide Olatunde,07031510773,"₦2,527,469.59",2024-03-16,credit,Office supplies purchase
+TXN0000681,Aisha Nwosu,07036836611,"  ₦  4,568,719  ",2023-07-27,credit,Bank charges
+TXN0000771,Ikenna Eze,09041517360,"₦1,664,339.19",2023-05-13,debit,Penalty charge
+TXN0000187,Ikenna Adeola,07066363203,"₦1,237,936.44",2024-07-18,credit,Office supplies purchase
+TXN0000842,Tochukwu Bakare,08116428781,"₦2,485,762.92",2025-12-26,credit,Product sales
+TXN0000172,Chiamaka Okon,08157925622,"  ₦  3,853,945  ",2023-11-20,debit,Petty cash reimbursement
+TXN0000261,Amaka Eze,07035620658.0,"₦4,245,105.44",2023-08-01,credit,Customer refund
+TXN0000440,Amaka Adeola,09022022334,"₦1,133,975.00",2023-01-24,debit,Office supplies purchase
+TXN0000311,Chidi Bello,08067894293,"₦3,172,166.52",2023-05-26,credit,Equipment maintenance
+TXN0000094,Chinwe Adeyemi,07067031780,"₦3,633,132.45",2023-07-22,debit,Courier service payment
+TXN0000222,Chidinma Durosinmi,09052529080,"₦123,300.98",2025-05-01,credit,Logistics payment
+TXN0000777,Blessing Bello,08152561918,"₦1,053,460.12",2024-04-05,credit,Penalty charge
+TXN0000668,Suleiman Garba,09052132786,"₦2,288,835.14",2025-11-17,credit,Commercial property rental
+TXN0000090,Halima Ogundimu,08138084065,"₦1,476,059.68",2023-08-24,credit,Refund issued
+TXN0000167,Amina Bello,08078702060,"₦1,625,585.15",2025-12-12,credit,Contract milestone payment
+TXN0000343,Yetunde Bello,08143422567,"₦162,015.76",2023-07-29,credit,Equipment deposit refund
+TXN0000231,Adaeze Igwe,07068479842,"₦2,045,967.17",2025-06-28,credit,Stationery and printing
+TXN0000756,Kunle Garba,08134150931,"₦4,758,915.34",2023-01-26,credit,Overcharge reversal
+TXN0000439,Gbenga Durosinmi,07081599943,"₦1,502,316.07",2025-02-20,credit,Penalty charge
+TXN0000176,Uche Fashola,08097699307,"₦3,593,132",2024-08-27,credit,Wholesale order payment
+TXN0000779,Amaka Fashola,09016560950,"₦3,633,909.62",2024-02-04,debit,Logistics payment
+TXN0000263,Tunde Eze,09011255447,"₦311,883.18",2023-09-25,debit,Digital product sale
+TXN0000178,Ifeoma Okafor,08135530194,"₦3,614,551",2024-04-28,credit,Contract milestone payment
+TXN0000817,Uche Nwosu,08164706947,"₦3,558,072.20",2023-04-08,credit,Office supplies purchase
+TXN0000500,Musa Okonkwo,08097967020,"₦2,777,330.18",2025-01-07,credit,Bank charges
+TXN0000558,Suleiman Nwagwu,08142038264,"₦2,023,109.37",2023-10-25,debit,Refund issued
+TXN0000112,Babatunde Eze,09020314430,"₦389,774.13",2025-05-29,debit,Bank charges
+TXN0000726,Patience Adeyemi,08056526217,"₦4,328,564.62",2024-02-26,debit,Wholesale order payment
+TXN0000550,Halima Eze,09024649727,"₦1,864,382.49",2025-10-23,credit,Petty cash reimbursement
+TXN0000655,Obinna Okafor,07034115720,"₦2,368,579.83",2023-12-17,debit,Commercial property rental
+TXN0000384,Chinwe Nwachukwu,08117492618,"₦4,746,251.27",2025-11-07,debit,Export shipment receipt
+TXN0000339,Chiamaka Igwe,07095399642,"₦1,923,620.86",2024-05-23,debit,Bank charges
+TXN0000352,Nkechi Onyekachi,09058535166,"₦219,736.38",2024-01-30,credit,Logistics payment
+TXN0000490,Kunle Obi,09037894449,"₦1,119,360.37",2024-06-12,debit,Wholesale order payment
+TXN0000451,Maryam Yusuf,08158219709,"₦785,447.75",2024-12-21,debit,Walk-in retail customer
+TXN0000469,Gbenga Nwagwu,07038278999,"₦2,944,517.20",2025-04-19,credit,Walk-in retail customer
+TXN0000055,Olawale Yusuf,09054531230,"₦4,598,128.48",2025-08-10,debit,B2B invoice settlement
+TXN0000812,Yetunde Adeyinka,09050228991,"₦1,182,906.42",2024-12-01,credit,Customer refund
+TXN0000392,Chidinma Adeyemi,09041950658,"₦1,913,674.89",2024-03-27,credit,Export shipment receipt
+TXN0000948,Blessing Okonkwo,08161140059,"₦789,736.17",2025-12-30,debit,Product sales
+TXN0000737,Emeka Bello,09013384602,"₦1,873,536.20",07/07/2023,credit,B2B invoice settlement
+TXN0000555,Tunde Yusuf,08094362201,"₦1,859,825.63",2023-04-07,debit,Contract milestone payment
+TXN0000913,Precious Olatunde,07094831479,"₦471,665.71",2025-09-03,credit,Wholesale order payment
+TXN0000182,Maryam Okafor,08063446065,"₦2,444,395.42",2025-07-01,debit,Refund issued
+TXN0000764,Zainab Fashola,08165755884,"₦4,084,327.54",2025-03-27,credit,Raw materials procurement
+TXN0000198,Rotimi Chibuike,09049238248,"₦3,424,390.64",2025-09-27,debit,Contract milestone payment
+TXN0000194,Olusegun Okeke,07063640933,"₦4,347,434.52",2023-02-01,credit,Equipment deposit refund
+TXN0000943,Blessing Bakare,07089335987,"₦1,262,848.46",2024-08-08,credit,Customer refund
+TXN0000867,Olusegun Afolabi,09024527300,"₦880,940.04",2024-07-14,debit,Digital product sale
+TXN0000372,Uchechukwu Bakare,09032778404,"₦2,572,949.10",2023-11-04,debit,Freelance project completion
+TXN0000257,Emeka Chibuike,08037914896,"₦4,601,172.61",2023-03-14,debit,Walk-in retail customer
+TXN0000155,Emmanuel Okon,09047792046,"₦3,033,497.98",2024-10-15,debit,Product sales
+TXN0000168,Tochukwu Nwagwu,08164435261,"₦961,724.71",2024-09-03,debit,Internet subscription
+TXN0000349,Uchechukwu Ogundimu,09029111373,"₦460,181.80",2024-03-12,debit,Raw materials procurement
+TXN0000674,Chinwe Okafor,08131485285,"₦3,536,189.53",2024-09-24,credit,Overcharge reversal
+TXN0000687,Tunde Obi,7037994829,"₦3,363,695.67",2025-09-28,credit,Export shipment receipt
+TXN0000262,Fatima Garba,08131 560 728,"₦4,486,488.72",2025-02-01,credit,Stationery and printing
+TXN0000071,Obinna Fashola,08151754894,"₦1,649,353.42",2024-08-13,debit,Fuel and transport
+TXN0000731,Musa Olatunde,09029274845,"₦1,843,975.96",2025-10-30,debit,Customer refund
+TXN0000302,Segun Olatunde,07097484373,"₦4,352,468.62",2024-12-17,debit,Equipment deposit refund
+TXN0000365,Tunde Nwagwu,08104416344,"₦3,133,281.12",2023-02-08,credit,Fuel and transport
+TXN0000001,Ngozi Adeyemi,08134108603,"₦3,682,487.84",2023-06-28,credit,Payment received for consulting services
+TXN0000244,Tunde Okeke,08118714828,"₦46,930.09",2023-09-04,debit,Commercial property rental
+TXN0000702,Ikenna Okafor,08072473113,"₦3,016,845.78",2023-01-17,credit,Office supplies purchase
+TXN0000463,Funmilayo Yusuf,08147740121,"₦1,472,451.42",2025-11-24,debit,Fuel and transport
+TXN0000527,Babatunde Garba,09040319824,"N4,590,136",2023-01-30,credit,Wholesale payment
+TXN0000588,Kunle Nwankwo,08075079345,"₦482,119.98",2025-11-30,debit,Staff salary disbursement
+TXN0000299,Halima Yusuf,09021497984,"₦1,057,346.82",2025-09-19,debit,Fuel and transport
+TXN0000472,Nkechi Yusuf,08156183568,"₦4,101,413.58",2023-05-13,credit,Logistics payment
+TXN0000002,Nneka Eze,07090445199,"₦3,580,240.05",2025-05-09,debit,Export shipment receipt
+TXN0000457,Chiamaka Bakare,08090439533,"₦3,060,102.00",2024-04-17,credit,Market stall daily takings
+TXN0000368,Emmanuel Ogundimu,08099501897,"₦3,297,236.83",2025-09-17,credit,Walk-in retail customer
+TXN0000658,Nkechi Ogundimu,09021031267,"₦185,950.12",2023-11-06,credit,Overcharge reversal
+TXN0000889,Uche Okonkwo,07035495204,"₦417,672.08",2023-09-17,debit,Staff salary disbursement
+TXN0000619,Musa Abdullahi,08134831200,"₦1,910,676.54",2024-02-28,debit,Equipment deposit refund
+TXN0000197,Rotimi Ibrahim,08070272124,"₦4,673,823.87",2025-05-05,credit,B2B invoice settlement
+TXN0000357,Olumide Musa,08054723078,"₦2,188,661.91",2023-03-05,credit,Refund issued
+TXN0000569,Zainab Ogunleye,09042006281,"-3,664,920",2023-11-30,credit,B2B invoice settlement
+TXN0000617,Temi Obi,07093837070,"₦4,870,650.79",12-December-2023,debit,Freelance project completion
+TXN0000841,Biodun Nwankwo,08073051311,"₦1,763,367.48",2025-09-12,debit,Freelance project completion
+TXN0000864,Ikenna Bello,08061439863,"₦542,187.48",2025-03-23,credit,Product sales
+TXN0000959,Obinna Okonkwo,07098157211,"₦1,018,172.90",2025-12-02,credit,Logistics payment
+TXN0000144,Emmanuel Onyekachi,08167448065,"₦2,869,821.93",2025-03-26,debit,Walk-in retail customer
+TXN0000831,Patience Adesanya,09043045291,"₦4,078,082.14",2025-10-01,credit,Overcharge reversal
+TXN0000945,Ikenna Mohammed,08153108891,"₦4,788,739.20",2025-12-17,credit,Stationery and printing
+TXN0000849,Kunle Bello,07064329433,"₦2,509,611.25",2025-05-17,debit,Retail sale - electronics
+TXN0000898,Ngozi Obi,07080077963,"₦1,422,186.91",,credit,B2B invoice settlement
+TXN0000511,Fatima Ogundimu,09036689827,"₦2,381,593.07",2025-12-26,debit,Petty cash reimbursement
+TXN0000278,Bimpe Bello,07032478196,"₦4,586,162.13",2025-12-13,credit,Raw materials procurement
+TXN0000893,Chukwuemeka Eze,08139846032,"₦3,019,608.54",2025-12-22,credit,Logistics payment
+TXN0000844,Ngozi Onyekachi,07067951164,"₦4,604,560.05",2024-12-16,credit,Bank charges
+TXN0000449,Emeka Mohammed,09014551832,"₦4,564,387.47",32/13/2026,credit,Product sales
+TXN0000189,Ikenna Okonkwo,08032351084,"₦1,446,672.63",2024-10-15,debit,Walk-in retail customer
+TXN0000157,Olabisi Okon,08112679315,"₦4,668,790.80",2024-01-24,debit,Equipment maintenance
+TXN0000640,Tochukwu Nwosu,08103105251,"₦4,910,939.85",2023-08-06,credit,Payment received for consulting services
+TXN0000219,Patience Okeke,09018965197,"₦4,602,000.73",2023-03-17,debit,Commercial property rental
+TXN0000494,Chidinma Adeola,09029516224,"₦2,722,862.14",2023-06-09,debit,Logistics payment
+TXN0000680,Olusegun Musa,07083967662,"₦3,762,073.70",2023-08-24,debit,Contract milestone payment
+TXN0000765,Chiamaka Okafor,09036741225,"₦4,439,908.77",2023-09-09,debit,Commercial property rental
+TXN0000903,Tunde Okeke,09032011612,"₦4,309,543.55",2025-04-26,credit,Equipment maintenance
+TXN0000177,Precious Martins,09028644974,"₦2,004,465.82",2023-10-15,credit,Payment received for consulting services
+TXN0000666,Ifeanyi Adeola,09021374845,"₦2,124,721.22",2024-03-15,debit,Market stall daily takings
+TXN0000873,Adaeze Afolabi,07080241105,"₦1,819,290.37",2024-09-20,credit,Commercial property rental
+TXN0000180,Adewale Adeyemi,07096268384,"₦2,746,397.93",2024-03-23,credit,Equipment maintenance
+TXN0000705,Chukwuemeka Olatunde,08110062026,"₦3,466,256.18",2024-03-12,debit,Export shipment receipt
+TXN0000708,Olawale Abdullahi,07032954088,"N4,553,289",2025-02-15,credit,B2B invoice settlement
+TXN0000789,Olusegun Eze,08052092406,"₦1,818,116.42",2025-05-16,credit,Walk-in retail customer
+TXN0000240,Amaka Mohammed,07066672565,"₦2,148,500.68",2024-07-03,debit,B2B invoice settlement
+TXN0000878,Festus Okonkwo,09010127592,"₦3,911,089.17",2024-07-02,debit,Bank charges
+TXN0000966,Chukwuemeka Adeyemi,08136068232,"₦1,252,941.12",2023-01-26,debit,Fuel and transport
+TXN0000466,Emmanuel Eze,08161431206,"₦1,920,744.83",2025-11-13,credit,Product sales
+TXN0000346,Adaeze Olatunde,09032976712,"₦372,807.74",2025-11-18,credit,Customer refund
+TXN0000559,,07068512910,"₦3,527,404.06",2024-08-16,credit,Export shipment receipt
+TXN0000937,Adewale Nwosu,07032656077,"₦4,279,269.94",2024-12-15,debit,Equipment maintenance
+TXN0000586,Chidinma Okeke,08136714837,"₦3,333,551.71",2025-09-19,credit,Internet subscription
+TXN0000692,Kayode Adebayo,08118775825,"₦1,372,002.70",2023-02-17,debit,Market stall daily takings
+TXN0000097,Rotimi Okonkwo,08059298063,"₦1,080,148.78",2024-11-03,credit,Courier service payment
+TXN0000434,Olawale Adesanya,09018467339,"₦791,303.19",2025-06-26,debit,Annual service contract
+TXN0000423,Chukwuemeka Okeke,09042600333,"₦447,854.77",2023-07-07,debit,Penalty charge
+TXN0000536,Olusegun Bello,08031751895,"₦4,624,344.30",2023-03-01,credit,Retail sale - electronics
+TXN0000611,Emmanuel Igwe,07036593035,"₦4,589,674.50",2024-04-27,credit,Penalty charge
+TXN0000706,Musa Martins,08090112833,"369,119 NGN",2023-10-19,credit,Overcharge reversal
+TXN0000092,Precious Onyekachi,08063922880,"₦3,097,924.56",2024-11-02,credit,Overcharge reversal
+TXN0000656,Segun Eze,08112543614,"₦2,648,486.55",2023-10-10,debit,Penalty charge
+TXN0000163,Tunde Nwankwo,07095344047,"₦4,953,083.38",2024-09-04,debit,Commercial property rental
+TXN0000006,Musa Okonkwo,08131197935,"₦856,107.67",2023-12-01,debit,Penalty charge
+TXN0000446,Chukwuemeka Ibrahim,08106271672,"₦3,642,569.52",2023-04-22,credit,Digital product sale
+TXN0000846,Segun Bello,08069757747,"₦4,187,267.25",2023-03-03,credit,Retail sale - electronics
+TXN0000492,Abdullahi Adebayo,08078521981,"₦4,087,855.68",2024-10-29,credit,Export shipment receipt
+TXN0000070,Olusegun Nwosu,09048706768,"₦4,580,405.90",2025-06-11,debit,Retail sale - electronics
+TXN0000426,Temi Olatunde,07068222379,"₦933,540.33",2025-08-17,credit,Retail sale - electronics
+TXN0000727,Olumide Okeke,08108430131,"₦2,295,052.71",2023-10-20,debit,Freelance project completion
+TXN0000595,Ikenna Nwankwo,08037732776,"₦2,112,653.96",2025-05-12,debit,Stationery and printing
+TXN0000505,Biodun Chibuike,09041309997,"₦2,696,216.46",2023-04-19,credit,Petty cash reimbursement
+TXN0000897,Gbenga Olatunde,08034603927,"₦620,901.35",2024-10-31,credit,Stationery and printing
+TXN0000546,Ifeanyi Martins,08096214624,"3,519,658 NGN",2025-02-27,debit,Equipment maintenance
+TXN0000918,Nneka Okonkwo,08075992727,"₦1,222,216.84",2025-06-01,credit,Staff salary disbursement
+TXN0000545,Biodun Adeyemi,09045114309,"₦2,296,684.54",2023-02-19,debit,Internet subscription
+TXN0000826,Chidi Okonkwo,08139263555,"₦1,120,035.29","August 20, 2024",debit,Penalty charge
+TXN0000547,Zainab Fashola,08139100550,"₦1,036,128.56",2024-11-18,credit,Equipment maintenance
+TXN0000351,Festus Adeyemi,07094090740,"₦3,412,915.53",2023-08-21,debit,Payment received for consulting services
+TXN0000480,Amaka Mohammed,08074705338,"₦1,696,092.51",2025-12-30,debit,Wholesale order payment
+TXN0000149,Ifeanyi Yusuf,09048819709,"₦2,047,462.92",2023-09-14,credit,Contract milestone payment
+TXN0000755,Blessing Adeola,08114066006,"₦4,607,382.00",2023-02-27,credit,Courier service payment
+TXN0000085,Kayode Bello,08130157662,"₦2,326,533.65",2023-11-20,debit,Stationery and printing
+TXN0000333,Gbenga Adeyemi,07031722069,"₦179,641.75",2023-07-06,debit,Wholesale payment
+TXN0000468,Amina Okafor,09034844933,"₦588,211.12",2024/02/20,credit,Contract milestone payment
+TXN0000483,Patience Yusuf,09055206955,"₦716,903.59",2025-11-23,credit,Staff salary disbursement
+TXN0000315,Blessing Okafor,08038955386,"₦1,865,820",2025-12-23,credit,Overcharge reversal
+TXN0000634,Olumide Afolabi,07092202624,"₦481,009.43",2024-02-14,debit,Petty cash reimbursement
+TXN0000661,Olumide Adesanya,08039016637,"₦3,625,630.86",2023-09-16,debit,Staff salary disbursement
+TXN0000139,Nkechi Bello,08154583814,"₦1,840,411.86",2025-06-19,debit,B2B invoice settlement
+TXN0000347,Kayode Bakare,08099797660,"₦28,722.86",14.11.2023,credit,Internet subscription
+TXN0000369,Nneka Mohammed,08136198093,"₦3,343,093.71",2025-01-09,debit,Wholesale payment
+TXN0000151,Yetunde Yusuf,08092717354,"₦3,546,806.00",2025-11-28,credit,Courier service payment
+TXN0000223,Amina Garba,08165232651,"₦3,921,457.85",2024-12-14,debit,Equipment deposit refund
+TXN0000061,Nneka Onyekachi,,"NGN 633,352",2024-08-21,credit,Overcharge reversal
+TXN0000877,Obinna Okonkwo,08117627423,"₦572,948.28",2023-09-12,debit,Customer refund
+TXN0000005,Aisha Eze,08114855124,"₦4,276,660.95",2025-02-17,debit,Wholesale order payment
+TXN0000205,Festus Fashola,07081599906,"₦4,595,801.50",2025-08-31,credit,Market stall daily takings
+TXN0000215,Tochukwu Adeyemi,09015528792,"₦2,153,365.80",2023-10-06,credit,Petty cash reimbursement
+TXN0000513,Precious Adeyinka,09024573311,"₦1,335,805.53",2025-03-12,credit,Equipment deposit refund
+TXN0000072,Chukwuemeka Bello,08055276722,"₦580,050.05",2025-11-19,credit,Market stall daily takings
+TXN0000932,Amina Okafor,09043367185,₦678.54,2023-09-05,credit,Staff salary disbursement
+TXN0000269,Ngozi Mohammed,08107439543,"₦460,347.20",2024-11-10,debit,Office supplies purchase
+TXN0000897,Gbenga Olatunde,08034603927,"₦620,901.35",2024-10-31,credit,Stationery and printing
+TXN0000088,Chidi Okafor,08115910964,"₦951,064.88",2023-10-08,credit,Bank charges
+TXN0000537,Amina Okafor,07089726788,"₦994,157.60",2024-10-29,credit,B2B invoice settlement
+TXN0000400,Ronke Fashola,08166124992,"₦1,398,507.84",2023-09-26,credit,Fuel and transport
+TXN0000020,Ifeoma Ogundimu,09028147706,"₦4,323,319.64",2023-12-04,debit,Courier service payment
+TXN0000059,Amaka Adeola,07065549757,"₦2,268,999.44",2024-04-17,credit,B2B invoice settlement
+TXN0000876,Chiamaka Adesanya,07036900127,"₦3,749,843.42",2023-07-24,credit,Market stall daily takings
+TXN0000763,Chukwuemeka Obi,08108763319,"₦1,878,641.18",2024-06-28,debit,Internet subscription
+TXN0000808,Gbenga Okafor,08074196564,"₦1,977,096.45",2025-05-27,debit,Logistics payment
+TXN0000810,Obinna Adeyemi,08150530269,"₦995,360.12",2024-06-28,debit,Annual service contract
+TXN0000384,Chinwe Nwachukwu,08117492618,"₦4,746,251.27",2025-11-07,debit,Export shipment receipt
+TXN0000782,Fatima Obi,08167950315,"₦262,834.34",2024-11-24,credit,Overcharge reversal
+TXN0000083,Olusegun Eze,08067443690,"₦1,497,681",2023-04-25,debit,Customer refund
+TXN0000658,Nkechi Ogundimu,09021031267,"₦185,950.12",2023-11-06,credit,Overcharge reversal
+TXN0000243,Suleiman Bello,09015125594,"₦3,776,283.17",2023-07-06,credit,Staff salary disbursement
+TXN0000066,,09039962498,"₦163,682.96",2024-08-02,debit,Retail sale - electronics
+TXN0000504,Chidinma Nwosu,08052383832,"₦2,632,277.07",2024-07-26,credit,Equipment maintenance
+TXN0000654,Ifeanyi Okafor,09058361613,"₦496,921.55",2024-11-16,credit,Digital product sale
+TXN0000359,Yetunde Nwachukwu,08030084386,"₦1,970,711.46",2023-06-24,debit,Staff salary disbursement
+TXN0000218,Obinna Afolabi,09042335038,"₦1,210,484.83",2025-05-16,credit,Contract milestone payment
+TXN0000054,Uchechukwu Obi,08150212267,"₦4,111,743.42",2025-01-11,debit,Commercial property rental
+TXN0000042,Ronke Bello,09030842524,"₦4,587,391.34",2023-10-01,debit,Internet subscription
+TXN0000376,Patience Nwosu,08093680314,"₦3,004,393.15",2024-01-08,debit,Wholesale order payment
+TXN0000839,Amaka Obi,08138376038,"₦4,664,442.73",2023-06-06,credit,Internet subscription
+TXN0000923,Emeka Adeola,2348160010766,"₦1,751,416.07",2025-10-25,credit,Retail sale - electronics
+TXN0000264,Funmilayo Durosinmi,08155336123,"₦1,168,439.33",2023-10-06,credit,Refund issued
+TXN0000495,Adewale Nwankwo,07061638360,"₦881,281.92",2023-05-23,debit,B2B invoice settlement
+TXN0000709,Olumide Bello,08116201541,"₦3,304,713.12",2025-06-07,credit,Logistics payment
+TXN0000926,Kunle Okafor,08104194647,"₦2,771,641.71",2023-06-25,debit,Annual service contract
+TXN0000431,Musa Obi,09041341452,"₦3,194,764.12",2025-05-01,credit,Fuel and transport
+TXN0000882,Rotimi Martins,08139276215,"₦1,612,361.96",2023-02-22,credit,Payment received for consulting services
+TXN0000625,Kayode Adeyemi,08138673362,"₦4,463,412.71",2025-10-03,credit,Annual service contract
+TXN0000542,Chidinma Nwosu,09034683710.0,"₦3,681,026.21",2024-11-01,credit,Wholesale payment
+TXN0000256,Segun Bello,09049510771,"₦786,971.25",2023-08-25,credit,Office supplies purchase
+TXN0000481,Olusegun Yusuf,08150530633,"₦434,445.53",2025-01-31,debit,Staff salary disbursement
+TXN0000454,Abdullahi Fashola,09039097172,"₦3,262,536.99",2024-02-19,debit,Commercial property rental
+TXN0000407,Segun Adeyemi,07088739850,"₦2,070,238.31",2023-02-17,credit,Market stall daily takings
+TXN0000657,Adewale Bello,08160499339,"₦3,850,874.23",2025-11-25,credit,B2B invoice settlement
+TXN0000940,Chidinma Okeke,08169806169,"N2,019,167",2024-04-19,credit,Petty cash reimbursement
+TXN0000108,Musa Igwe,09027610913,"₦1,850,580.44",2023-06-23,credit,Wholesale order payment
+TXN0000354,Ikenna Durosinmi,09021209981,"₦769,196.01",11/10/2024,credit,Wholesale order payment
+TXN0000886,Ngozi Okon,08058162405,"₦382,025.27",2025-02-07,debit,Export shipment receipt
+TXN0000003,Olusegun Ogundimu,09025708456,"₦1,076,961.15",2023-07-29,credit,Raw materials procurement
+TXN0000591,Olumide Okonkwo,09018178136,"₦2,844,491.69",2025-08-20,credit,Equipment maintenance
+TXN0000307,Halima Ogunleye,08143160157,"₦3,827,489.20",2025-04-07,credit,Equipment deposit refund
+TXN0000947,Olumide Obi,08068367003,"₦3,007,647.18",2024-04-03,debit,Penalty charge
+TXN0000585,Adaeze Fashola,08109981786,"₦2,021,743.01",2025-05-19,debit,Internet subscription
+TXN0000482,Olawale Nwachukwu,08160627384,"₦4,566,812.55",2023-02-21,credit,Staff salary disbursement
+TXN0000019,Halima Bello,08111264748,"₦4,306,814.85",2023-04-14,credit,Retail sale - electronics
+TXN0000078,Tochukwu Adesanya,07066328534,"₦1,609,225.86",2024-05-04,credit,Digital product sale
+TXN0000428,Nkechi Adeyemi,08115380354,"₦3,291,617.94",2025-03-04,debit,Internet subscription
+TXN0000794,Bimpe Adeola,09010434695,"₦1,237,864.68",2025-12-24,debit,Retail sale - electronics
+TXN0000380,Amaka Okeke,07081639417,"₦1,272,962.88",2023-06-21,debit,Courier service payment
+TXN0000633,Musa Ogundimu,09016751088,"₦3,762,916.55",2023-09-04,debit,Equipment deposit refund
+TXN0000211,Emeka Yusuf,09036038413,"₦511,605.95",2025-06-01,debit,Logistics payment
+TXN0000723,Funmilayo Mohammed,07066483284,"₦543,637.46",2025-07-13,debit,Retail sale - electronics
+TXN0000253,Ifeoma Bello,08111446410,"₦580,374.91",2023-04-23,credit,Logistics payment
+TXN0000393,Amaka Bello,07060163128,"₦1,317,116.78",2025-03-28,debit,Retail sale - electronics
+TXN0000031,Chiamaka Adeyinka,07066817881,"₦3,747,513.32",2024-04-29,credit,Wholesale payment
+TXN0000921,Zainab Bello,07085821657,"₦4,847,364.72",2023-10-29,credit,Equipment maintenance
+TXN0000684,Amaka Eze,08109817341,"₦1,406,915.79",2025-12-29,debit,Retail sale - electronics
+TXN0000291,Ikenna Okon,07083817030,"₦4,204,065.43",2025-05-07,debit,Stationery and printing
+TXN0000820,Musa Okeke,09011463496,"₦652,861.78",04-Sep-2023,credit,Commercial property rental
+TXN0000565,Maryam Fashola,08059909947,"₦442,697.17",2024-07-13,debit,Commercial property rental
+TXN0000679,Fatima Yusuf,09011656653,"₦2,064,407.65",2025-02-08,credit,Office supplies purchase
+TXN0000243,Suleiman Bello,09015125594,"₦3,776,283.17",2023-07-06,credit,Staff salary disbursement
+TXN0000627,Gbenga Eze,09035981414,"₦2,804,492.18",2023-08-19,credit,Logistics payment
+TXN0000587,Uche Ogunleye,09048342869,"NGN 4,712,044",2023-05-20,credit,Wholesale order payment
+TXN0000207,Suleiman Adebayo,08119507579,"₦1,946,088.46",2024-11-10,credit,Export shipment receipt
+TXN0000073,Adewale Okon,08033147112,"₦3,113,358.05",2025-06-24,credit,Courier service payment
+TXN0000825,Musa Nwosu,07032684405,"  ₦  2,960,768  ",2025-07-21,debit,Bank charges
+TXN0000128,Abdullahi Bakare,08130875431,"₦4,370,647.67",2023-07-30,credit,Bank charges
+TXN0000304,Uchechukwu Adeyemi,07037954031,"₦3,237,034.09",2023-01-18,debit,Commercial property rental
+TXN0000895,Emeka Okonkwo,08153586506,"₦3,976,299.49",2023-05-16,credit,Equipment maintenance
+TXN0000816,Blessing Okon,09055141309,"₦4,900,631.64",2025-05-22,debit,Overcharge reversal
+TXN0000107,Ronke Fashola,08145701311,"₦907,437.09",2025-03-31,credit,Retail sale - electronics
+TXN0000664,Ifeoma Adeyemi,07089489146,"₦4,687,728.36",2024-04-23,debit,Market stall daily takings
+TXN0000508,Halima Ogunleye,08074713926,"₦1,285,150.13",2023-12-24,credit,Market stall daily takings
+TXN0000049,Fatima Ogunleye,09015492066,"₦1,634,565.60",2025-02-15,debit,Courier service payment
+TXN0000773,Babatunde Okeke,08101947939,"₦637,523.62",2025-02-17,credit,Bank charges
+TXN0000695,Ngozi Adeyemi,08117110523,"₦4,585,017.61",2024-11-05,credit,Payment received for consulting services
+TXN0000415,Kayode Adesanya,09024019180,"₦3,999,895.37",2024-07-10,debit,Customer refund
+TXN0000074,Chidi Okafor,0904203,"₦3,996,669.01",2024-09-28,debit,Retail sale - electronics
+TXN0000583,Chidi Adeola,08101167847,"₦4,012,280.78",2025-01-22,debit,Market stall daily takings
+TXN0000160,Fatima Adebayo,07063265774,"₦1,443,364.18",2025-07-11,debit,Fuel and transport
+TXN0000330,Maryam Bello,07091597897,"₦3,633,396.52",2025-02-27,credit,Payment received for consulting services
+TXN0000479,Obinna Adeyemi,08038742158,"₦3,624,958.29",2023-02-08,debit,Export shipment receipt
+TXN0000728,Maryam Fashola,07088236918,"₦2,880,875.70",2024-08-12,debit,Raw materials procurement
+TXN0000245,Aisha Ibrahim,09011498726,"₦512,584.64",2024-09-04,credit,Overcharge reversal
+TXN0000190,Yetunde Okonkwo,09053708481,"₦1,376,132.03",2023-12-25,debit,Annual service contract
+TXN0000229,Uche Chibuike,08141962077,"₦3,467,335.99",2025-05-06,debit,Customer refund
+TXN0000944,Adaeze Adesanya,07080406730,"₦3,343,456.92",2023-10-15,debit,Internet subscription
+TXN0000395,Kayode Okonkwo,08113401858,"₦4,181,755.38",2023-08-07,credit,Market stall daily takings
+TXN0000563,Zainab Onyekachi,(0901)6255068,"₦1,757,099.49",2023-06-29,debit,Equipment deposit refund
+TXN0000013,Segun Yusuf,08110971823,"₦2,837,001.04",2025-09-22,credit,Refund issued
+TXN0000716,Gbenga Nwankwo,N/A,"₦1,328,491.58",2023-06-18,credit,Export shipment receipt
+TXN0000115,Amaka Yusuf,08073963933,"₦1,280,213.13",2023-11-10,credit,Wholesale order payment
+TXN0000232,Olusegun Ibrahim,08140548532,"₦2,688,274.29",2025-07-25,debit,Annual service contract
+TXN0000593,Amaka Adeyemi,07080451304,"₦3,125,952.42",2025-05-26,debit,Customer refund
+TXN0000635,Abdullahi Adeola,08057088983,"₦3,069,531.98",2025-05-22,debit,Contract milestone payment
+TXN0000280,Ifeanyi Adesanya,07095986539,"₦2,944,956.30",2024-09-20,debit,Refund issued
+TXN0000966,Chukwuemeka Adeyemi,08136068232,"₦1,252,941.12",2023-01-26,debit,Fuel and transport
+TXN0000191,Amaka Obi,09018799030,"₦2,081,915.00",2025-02-09,debit,Walk-in retail customer
+TXN0000202,Ngozi Eze,09023007598,"₦482,021.29",2024-01-29,debit,Fuel and transport
+TXN0000373,Uche Okonkwo,08116956063,"₦3,601,418.17",2025-09-07,credit,Overcharge reversal
+TXN0000952,Chukwuemeka Obi,08038331510,"₦3,251,859.67",2024-09-13,credit,Payment received for consulting services
+TXN0000890,Amaka Okonkwo,07064937884,"₦4,045,154.15",2025-03-30,debit,Wholesale order payment
+TXN0000196,Uchechukwu Olatunde,09031654371,"₦3,612,206.66",2024-10-17,debit,B2B invoice settlement
+TXN0000126,Amina Chibuike,09034780297,"₦3,919,109.90",2024-05-04,debit,Wholesale payment
+TXN0000260,Adewale Onyekachi,07088277218,"₦3,879,541.84",2024-05-17,debit,Payment received for consulting services
+TXN0000274,Maryam Adeyinka,07083905100,"₦501,121.62",2024-06-29,credit,Internet subscription
+TXN0000360,Festus Eze,08072700366,"₦3,084,616.17",2023-08-23,credit,Digital product sale
+TXN0000700,Chidinma Abdullahi,+2348061722846,"₦2,964,636.05",2023-09-16,debit,Raw materials procurement
+TXN0000146,Gbenga Abdullahi,08062277144,"₦2,260,487.40",2025-06-30,debit,Market stall daily takings
+TXN0000840,Bimpe Garba,09017494305,"₦3,927,837.70",2023-05-18,debit,Equipment deposit refund
+TXN0000143,Abdullahi Afolabi,09030583829,"₦1,180,358.90",2025-01-11,credit,Freelance project completion
+TXN0000288,Emeka Adeola,08054941719,"₦3,125,642.22","July 18, 2023",debit,Retail sale - electronics
+TXN0000862,Obinna Eze,09034409512,"NGN 4,956,245",2024-05-16,credit,Refund issued
+TXN0000614,Festus Nwosu,09032 283 248,"₦3,141,667.22",2023-06-18,credit,Equipment maintenance
+TXN0000114,Olumide Adeyemi,08153717362,"₦841,079.47",2023-08-22,credit,Wholesale payment
+TXN0000048,Adewale Bakare,07098961107.0,"₦2,959,667.93",2023-06-21,credit,Digital product sale
+TXN0000663,Uchechukwu Nwachukwu,08036257547,"₦2,537,743.14",2023-09-13,credit,Contract milestone payment
+TXN0000150,Maryam Adeyinka,08079249336,"₦910,224.70",2025-06-05,credit,Fuel and transport
+TXN0000193,Festus Adesanya,09036225647,"₦3,623,061.27",2024-07-03,credit,Digital product sale
+TXN0000242,Zainab Abdullahi,08075064462,"₦4,663,661.45",2025-01-08,debit,Market stall daily takings
+TXN0000814,Ronke Chibuike,09023328808,"₦3,913,693.25",2025-10-25,credit,Digital product sale
+TXN0000336,Suleiman Olatunde,08076865417,"₦3,054,453.40",2025-03-15,credit,Commercial property rental
+TXN0000644,Ngozi Nwachukwu,08092557220,"₦2,226,607.11",2023-02-10,credit,Staff salary disbursement
+TXN0000850,Tunde Adeyemi,08106717637,"₦1,094,922.61",2023-06-08,debit,Petty cash reimbursement
+TXN0000052,Babatunde Okonkwo,08062747534,"-540,940",2025-02-07,credit,Retail sale - electronics
+TXN0000859,Biodun Olatunde,08067630409,"₦4,670,312.83",2024-07-27,debit,Retail sale - electronics
+TXN0000470,Halima Adeyemi,2347063483580,"₦275,792.16",2023-10-25,debit,B2B invoice settlement
+TXN0000827,Fatima Obi,08113522752,"₦7,499.11",2025-01-25,debit,Equipment deposit refund
+TXN0000310,Amina Adesanya,08095630978,"₦1,111,656.43",2024-09-20,debit,Raw materials procurement
+TXN0000024,Maryam Nwankwo,08133426900,"₦1,571,262.22",2023-09-26,debit,Contract milestone payment
+TXN0000850,Tunde Adeyemi,08106717637,"₦1,094,922.61",2023-06-08,debit,Petty cash reimbursement
+TXN0000332,Temi Obi,09016765865,"₦394,613.56",2025-07-06,debit,Contract milestone payment
+TXN0000320,Obinna Okafor,09012073581,"₦2,372,244.49",2023-01-20,credit,Market stall daily takings
+TXN0000199,Amaka Ogundimu,08079169525,"₦4,584,538.50",2023-05-01,credit,Fuel and transport
+TXN0000874,Adewale Okon,09025901033,"₦2,712,563.85",2024-11-18,credit,Contract milestone payment
+TXN0000098,Yetunde Bakare,07064205279,"₦550,076.78",27-Sep-2023,debit,Payment received for consulting services
+TXN0000969,Olawale Garba,07090831808,"₦3,273,176.85",2025-11-03,debit,Office supplies purchase
+TXN0000869,Obinna Nwosu,09048984304,"₦803,865.46",2024-12-27,debit,Fuel and transport
+TXN0000561,Bimpe Bello,07093274069,"₦1,111,108.21",2024-07-23,credit,Annual service contract
+TXN0000426,Temi Olatunde,07068222379,"₦933,540.33",2025-08-17,credit,Retail sale - electronics
+TXN0000517,Chinwe Mohammed,09034636946,"₦3,461,261.35",2024-10-24,credit,Courier service payment
+TXN0000696,Ngozi Okeke,08154201173,"₦2,368,145.84",2023-04-22,credit,Retail sale - electronics
+TXN0000910,Segun Obi,08036417663,"₦2,113,230.57",2025-04-04,debit,Equipment maintenance
+TXN0000087,Chidi Durosinmi,08140368085,"₦3,291,319.96",2023-04-11,debit,Fuel and transport
+TXN0000277,Fatima Ibrahim,invalid_number,"₦1,659,004.10",2023-09-25,credit,Penalty charge
+TXN0000668,Suleiman Garba,09052132786,"₦2,288,835.14",2025-11-17,credit,Commercial property rental
+TXN0000411,Halima Adesanya,09032266851,"₦3,488,265.57",2025-07-24,debit,Equipment maintenance
+TXN0000387,Precious Olatunde,09030179690,"₦3,284,592.67",2024-08-08,credit,Freelance project completion
+TXN0000127,Segun Afolabi,07087391997,"₦1,409,217.78",2025-12-16,credit,Fuel and transport
+TXN0000279,Chinwe Martins,07081695038,"₦1,613,354.72",2025-06-13,debit,Overcharge reversal
+TXN0000935,Chidi Okonkwo,08069877817,"₦3,338,664.45",2023-08-08,debit,Refund issued
+TXN0000833,Tunde Yusuf,07031673190,"₦104,069.22",2023-03-31,credit,Courier service payment
+TXN0000901,Emeka Bakare,08065416675,"₦3,621,404.67",2023-06-30,debit,Fuel and transport
+TXN0000856,Kunle Bello,08051565160,"₦1,158,234.61",2023-10-16,credit,Equipment maintenance
+TXN0000309,Patience Okonkwo,08168511330,"₦850,348.33",2024-01-06,debit,Refund issued
+TXN0000669,Patience Eze,08099378911,"₦4,759,132.85",2025-04-16,debit,Stationery and printing
+TXN0000955,Ifeoma Ibrahim,08059875362.0,"₦3,737,504.71",2023-04-04,credit,Digital product sale
+TXN0000044,Nkechi Okafor,09058130188,"₦1,373,349.94",2024-08-08,debit,B2B invoice settlement
+TXN0000639,Funmilayo Eze,08056983542,"₦1,488,588.76",2025-07-20,debit,Freelance project completion
+TXN0000616,Chidinma Nwankwo,08143333024,"₦1,838,314.02",2025-02-11,credit,Payment received for consulting services
+TXN0000514,Nkechi Abdullahi,09055660743,"₦4,966,077.63",2023-01-22,credit,Payment received for consulting services
+TXN0000105,Olusegun Adeola,08034825620,"₦1,758,555.11",2024-03-11,debit,Walk-in retail customer
+TXN0000540,Ronke Adebayo,08034707756,"₦4,258,331.01",2023-12-17,credit,Wholesale payment
+TXN0000793,Ronke Garba,07063418574,"₦3,663,508.16",2024-01-30,credit,Customer refund
+TXN0000711,Yetunde Nwankwo,08110893537,"₦1,400,726.50",2025-11-06,debit,Staff salary disbursement
+TXN0000014,Temi Ogundimu,08138852897,"₦2,115,978.13",2024-02-16,debit,Market stall daily takings
+TXN0000255,Halima Yusuf,08060492516,"₦2,146,908.18",2024-06-22,credit,Petty cash reimbursement
+TXN0000834,Precious Musa,07030157641,"₦532,141.55",2024-11-24,credit,Staff salary disbursement
+TXN0000424,Olusegun Eze,08031002860,"₦770,015.22",2023-08-08,credit,B2B invoice settlement
+TXN0000340,Tunde Bakare,09028594877,"₦3,507,620.80",2024-03-21,debit,Market stall daily takings
+TXN0000383,Temi Adesanya,09042998417,"₦2,774,779.33",2024-09-20,debit,Equipment deposit refund
+TXN0000166,Ronke Nwachukwu,08100317716,"₦2,094,192.10",2024-02-22,debit,Digital product sale
+TXN0000609,Patience Afolabi,08114659599,"₦4,684,892.97",2025-01-23,credit,Overcharge reversal
+TXN0000235,Musa Adeyemi,07085882609,"₦3,051,503.88",2023-10-13,credit,Export shipment receipt
+TXN0000406,Biodun Ogundimu,08153828861,"₦3,265,238.98",2025-03-20,debit,Internet subscription
+TXN0000564,Emmanuel Olatunde,08097110724,"₦2,071,261.84",2023-06-26,debit,Petty cash reimbursement
+TXN0000704,Adewale Musa,08159704122,"₦1,678,634.59",2024-11-04,debit,Wholesale payment
+TXN0000667,Chidinma Adesanya,09056623350,"₦2,921,726.74",2025-06-20,debit,Equipment deposit refund
+TXN0000582,Amina Eze,08055504863,"₦1,924,213.19",2024-09-30,debit,Walk-in retail customer
+TXN0000909,Amaka Ogunleye,08069232573,"₦2,157,652.45",2025-10-25,debit,Office supplies purchase
+TXN0000770,Ifeanyi Adeyemi,08095477774,"₦3,831,660.96",2024-06-11,credit,Market stall daily takings
+TXN0000768,Chiamaka Yusuf,09014930202,"₦3,559,853.90",,credit,Bank charges
+TXN0000051,Olabisi Garba,08112117636,"₦572,390.04",2025-08-10,debit,Wholesale order payment
+TXN0000065,Fatima Adeyemi,08063486102,"₦1,323,598.30",2024-05-06,credit,Wholesale order payment
+TXN0000567,Adewale Ibrahim,07030041048,"₦1,501,196.96",2025-08-25,debit,Customer refund
+TXN0000362,Ifeoma Obi,08141171198,"₦1,589,270.79",2024-09-18,credit,Stationery and printing
+TXN0000342,Ikenna Olatunde,09020214253,"₦126,848.07",2023-04-26,credit,Bank charges
+TXN0000093,Adewale Durosinmi,08146850067,CORRUPTED,2023-07-19,credit,Product sales
+TXN0000799,Kunle Musa,09027680384,"₦4,931,238.25",2025-10-25,debit,Equipment maintenance
+TXN0000022,Fatima Okeke,09048436429,"₦2,655,865.11",2025-11-06,credit,Retail sale - electronics
+TXN0000021,Adewale Olatunde,09029324245,"₦2,433,613.72",2024-03-21,credit,Equipment deposit refund
+TXN0000736,Kunle Nwagwu,08107416504,"₦4,182,587.46",2023-07-30,debit,Contract milestone payment
+TXN0000133,Fatima Chibuike,09027669093,"₦4,183,520.26",2023-02-03,credit,Commercial property rental
+TXN0000338,Fatima Adesanya,09029816696,"₦2,541,910.33",2023-12-29,credit,Equipment deposit refund
+TXN0000720,Tochukwu Adesanya,08153151542,"₦4,709,677.92",2025-06-17,credit,Raw materials procurement
+TXN0000743,Abdullahi Okeke,09036415127,"₦3,709,198.70",2023-01-28,credit,Bank charges
+TXN0000549,Musa Bakare,08154003592,"₦3,245,367.48",2024-03-05,credit,B2B invoice settlement
+TXN0000852,Tochukwu Adeyemi,08114734646,"₦532,769.48",2023-01-23,debit,Staff salary disbursement
+TXN0000227,Ikenna Nwosu,08165469119,"₦570,217.88",2025-09-29,debit,Freelance project completion
+TXN0000916,Uchechukwu Ogundimu,08071575550,"₦4,019,561.14",2025-10-01,debit,Market stall daily takings
+TXN0000459,Suleiman Abdullahi,08110540722,"₦4,844,091.00",2025-04-25,credit,Internet subscription
+TXN0000316,Nneka Durosinmi,08165236039,"₦1,918,060.61",2023-12-09,credit,Bank charges
+TXN0000829,Nkechi Okafor,07081785812,"₦3,440,732.90",2024-06-11,credit,Fuel and transport
+TXN0000348,Olabisi Okonkwo,08148230079,"₦2,751,025.82",2024-10-12,credit,Equipment maintenance
+TXN0000630,Chiamaka Nwankwo,08070484433,"₦4,153,580.78",2025-07-18,debit,Freelance project completion
+TXN0000498,Amaka Adesanya,07080136218,"₦2,552,364.18",2024-08-25,credit,Payment received for consulting services
+TXN0000804,Tunde Eze,08160854070,"₦1,895,784.28",2023-08-20,credit,Fuel and transport
+TXN0000056,Biodun Nwosu,09034091349,"₦2,849,463.30",19.11.2024,credit,Petty cash reimbursement
+TXN0000887,Olumide Okafor,08099517611,"₦4,274,117.23",2024-12-03,debit,Freelance project completion
+TXN0000409,Olusegun Adesanya,08064403218,"₦422,014.18",2025-03-09,credit,Equipment deposit refund
+TXN0000623,Chinwe Onyekachi,2348079387865,"₦1,301,828.11",2024-11-25,credit,Retail sale - electronics
+TXN0000453,Funmilayo Okonkwo,08071472955,"₦2,603,828.86",2024-04-10,credit,Customer refund
+TXN0000401,Halima Chibuike,07067251427,"₦980,718.04",2023-11-03,credit,Wholesale order payment
+TXN0000612,Bimpe Okafor,09020568440,"₦400,932.75",2025-10-03,debit,Penalty charge
+TXN0000690,Amaka Abdullahi,08055086491,"₦1,106,127.83",immediately,credit,Payment received for consulting services
+TXN0000268,Uche Okafor,08033729376,"₦4,118,455.24",2023-06-22,debit,Penalty charge
+TXN0000778,Olawale Olatunde,09015018095,"₦3,296,421.93",2023-02-14,debit,Customer refund
+TXN0000576,Olusegun Nwachukwu,08050315519,"3,786,792 NGN",2023-03-09,credit,Petty cash reimbursement
+TXN0000063,Funmilayo Olatunde,08059680808,"₦268,518.57",2024-09-14,credit,Logistics payment
+TXN0000824,Gbenga Afolabi,07068614893,"₦828,008.34",2025-02-25,debit,Product sales
+TXN0000209,Precious Nwosu,09038230960,"₦2,765,412.11",2024-01-16,debit,Retail sale - electronics
+TXN0000703,Temi Bello,09025768277,"₦1,002,259.33",2023-05-21,debit,Commercial property rental
+TXN0000275,Nneka Adebayo,09015952633,"₦4,957,713.83",2024-04-29,debit,Penalty charge
+TXN0000919,Blessing Eze,08064595680,"₦3,394,168.23",2025-07-09,credit,Courier service payment
+TXN0000030,Segun Okeke,07062484601,"₦209,623.38",2023-03-23,credit,Market stall daily takings
+TXN0000649,Suleiman Adeyemi,08104738845,"₦431,416.39",2023-12-21,debit,Logistics payment
+TXN0000422,Chinwe Okonkwo,08063958849,"₦1,622,905.18",2024-07-19,debit,Export shipment receipt
+TXN0000732,Kayode Okonkwo,09050748853,"₦366,440.86",2025-08-03,debit,Digital product sale
+TXN0000645,Funmilayo Bello,08150132108,"₦4,238,223.84",2025-05-01,debit,Office supplies purchase
+TXN0000132,Biodun Adeyemi,08133618086,"₦2,744,246.83",2025-12-16,debit,Walk-in retail customer
+TXN0000408,Babatunde Durosinmi,08053532803,"₦515,495.07",2025-08-27,credit,Internet subscription
+TXN0000762,Blessing Nwachukwu,08131078144,"₦2,928,439.18",2023/07/26,credit,Market stall daily takings
+TXN0000117,Patience Okafor,08144608259,"₦1,760,035.14",2025-08-03,credit,Raw materials procurement
+TXN0000946,Uchechukwu Adeyinka,08169373385,"₦4,008,078.65",2025-02-09,credit,Refund issued
+TXN0000476,Olabisi Okon,09020763232,"₦2,802,297.32",2023-01-24,debit,Courier service payment
+TXN0000894,Bimpe Adeola,08096001957,"₦1,076,313.23",2023-10-25,credit,Payment received for consulting services
+TXN0000922,Olabisi Adesanya,08095094327,"₦323,550.15",2025/07/18,credit,Office supplies purchase
+TXN0000436,Emmanuel Martins,07030581546,"₦2,979,016.25",10-Sep-2024,credit,Digital product sale
+TXN0000254,,08070190431,"₦4,765,104.50",2024-06-14,credit,Equipment deposit refund
+TXN0000334,Musa Obi,09035718584,"₦271,848.93",2025-07-19,debit,Commercial property rental
+TXN0000458,Biodun Durosinmi,09042249600,"₦3,023,756.44",2025-02-04,debit,Petty cash reimbursement
+TXN0000430,Chiamaka Olatunde,08101656810.0,"₦3,289,777.33",08-Jun-2024,credit,Payment received for consulting services
+TXN0000758,Chinwe Igwe,07085167027,"₦3,762,435.03",2023-07-02,debit,Fuel and transport
+TXN0000116,Precious Olatunde,09039457911,"₦2,244,801.83",2024-10-23,debit,Refund issued
+TXN0000225,Ifeoma Bello,08099259518,"₦2,799,464.84",2024-04-19,credit,Wholesale order payment
+TXN0000968,Biodun Nwosu,07099251760,"₦320,685.42",2024-07-19,debit,Refund issued
+TXN0000721,Tunde Yusuf,07038385256,"₦4,171,577.26",2025-05-08,debit,Internet subscription
+TXN0000493,Adewale Martins,07086936404,"₦1,218,833.46",2025-09-14,debit,Staff salary disbursement
+TXN0000557,Rotimi Bakare,09034368907,"₦1,026,174.23",2024-10-11,credit,Raw materials procurement
+TXN0000366,Funmilayo Okafor,07083569531,"₦2,758,194.20",2025-08-24,credit,Raw materials procurement
+TXN0000738,Kunle Okonkwo,08053700514,"₦483,467.73",2023-12-10,credit,Customer refund
+TXN0000402,Tunde Eze,09058958741,"₦3,926,772.02",2023-04-08,credit,Office supplies purchase
+TXN0000502,Obinna Bello,07097142130,"₦2,272,244.60",2025-07-10,credit,Wholesale order payment
+TXN0000672,Olumide Adebayo,09035667733,"₦2,376,400.13",2023-09-29,debit,Internet subscription
+TXN0000300,Suleiman Mohammed,08148502613,"₦3,902,691.89",2023-03-01,credit,Fuel and transport
+TXN0000748,Olawale Okeke,07063428815,"₦391,283.49",2024-09-29,credit,Walk-in retail customer
+TXN0000308,Gbenga Olatunde,08137022366,"₦3,683,792.11",2024-01-24,credit,Market stall daily takings
+TXN0000871,Adewale Garba,09045308442,"₦4,849,895.64",2025-12-02,debit,Fuel and transport
+TXN0000544,Ronke Obi,09038309504,2792655,2024-03-22,debit,Walk-in retail customer
+TXN0000907,Segun Igwe,09038614497,"₦2,001,324.43",2025-05-16,debit,Digital product sale
+TXN0000358,Ikenna Olatunde,08075000558,"₦4,570,887.50",2025-02-03,credit,Annual service contract
+TXN0000241,Tunde Adebayo,09045766993,CORRUPTED,2023-09-12,credit,Contract milestone payment
+TXN0000598,Funmilayo Ibrahim,07091542796,"₦2,891,177.14",2024-07-13,debit,Customer refund
+TXN0000647,Patience Nwachukwu,09045817736,"₦2,181,431.90",2024-01-29,debit,Walk-in retail customer
+TXN0000390,Adaeze Bello,2349019645334,"₦2,035,969.56",2023-05-29,debit,Logistics payment
+TXN0000629,Olawale Okon,08054129836,"₦3,384,704.13",2023-02-23,credit,Product sales
+TXN0000715,Chidi Okafor,09055898448,"₦206,194.04",2024-11-19,debit,Customer refund
+TXN0000866,Bimpe Adebayo,08036380120,"₦4,042,763.64",2025-08-27,credit,Digital product sale
+TXN0000694,Olusegun Eze,08110787936,"₦2,100,600.31",2023-01-11,debit,Retail sale - electronics
+TXN0000775,Ikenna Bello,08152427676,"₦1,484,469.35",2025-07-22,debit,Refund issued
+TXN0000214,Aisha Onyekachi,08134137094,"₦2,479,264.28",2025-07-26,debit,Payment received for consulting services
+TXN0000626,Chinwe Eze,09030892920,"₦273,308.55",2025-08-21,debit,Customer refund
+TXN0000688,Festus Mohammed,07060519213,"₦4,080,374.97",2023-09-10,debit,Fuel and transport
+TXN0000503,Emeka Adebayo,09043972005,"₦1,346,617.62",21/01/2025,debit,Commercial property rental
+TXN0000069,Chukwuemeka Adeola,08154 200 476,"₦4,809,574.56",2023-02-12,debit,Stationery and printing
+TXN0000445,Adaeze Nwankwo,08169963605,"₦3,848,521.62",2024-12-17,debit,Freelance project completion
+TXN0000004,Abdullahi Ogunleye,08037707870,"₦4,865,592.26",2024-08-23,debit,Stationery and printing
+TXN0000220,Ikenna Musa,08051834914,"₦3,288,179.42",2023-04-01,debit,Internet subscription
+TXN0000529,Zainab Fashola,09015439759,"₦3,420,599.87",2024-10-20,credit,Internet subscription
+TXN0000091,Nneka Afolabi,09019350154,"  ₦  3,953,514  ",2023-09-11,debit,Stationery and printing
+TXN0000651,Uchechukwu Eze,08055666248,"₦3,088,005.83",2024-04-03,debit,Export shipment receipt
+TXN0000204,Festus Fashola,08031568678,"₦1,886,159.26",2023-01-20,credit,Petty cash reimbursement
+TXN0000135,Ikenna Eze,invalid_number,"₦3,178,536.12",2024-06-03,debit,Export shipment receipt
+TXN0000290,Chukwuemeka Ogunleye,09037802377,"₦4,185,475.22",2023-11-06,credit,Retail sale - electronics
+TXN0000509,Olawale Ogunleye,08118135582,"2,637,181 NGN",2023-10-25,credit,Fuel and transport
+TXN0000192,Olumide Okonkwo,08077768273,"₦2,812,148.55",2025-12-21,credit,Courier service payment
+TXN0000497,Blessing Adeyemi,07087502096,"₦3,407,743.18",2024-09-15,debit,Commercial property rental
+TXN0000807,Emeka Adeyinka,08096745583,"₦507,138.23",2023-06-23,credit,Customer refund
+TXN0000861,Gbenga Eze,08164808770,"₦4,285,076.29",2023-09-22,debit,Raw materials procurement
+TXN0000272,Adaeze Obi,09054180005,"₦4,010,939.33",2025-02-22,debit,Petty cash reimbursement
+TXN0000201,Precious Okonkwo,07098106820,"₦79,150.97",,debit,Annual service contract
+TXN0000226,Zainab Martins,07033310554,"(2,148,049)",2024-02-26,credit,Stationery and printing
+TXN0000386,Nneka Onyekachi,08050633429,"₦4,653,459.61",2025-12-03,credit,Internet subscription
+TXN0000601,Babatunde Bello,08138937547,"₦4,263,946.85",2023-05-03,debit,Contract milestone payment
+TXN0000713,Segun Bello,09048301232,"₦2,906,142.83",2023-03-16,credit,Contract milestone payment
+TXN0000252,Biodun Eze,08102606795,"₦1,953,962.15",2023-05-16,debit,Equipment deposit refund
+TXN0000009,Segun Ibrahim,08078548432,"₦3,779,032.90",2023-11-10,debit,Freelance project completion
+TXN0000643,Patience Obi,08074056398,"₦3,130,482.73",2024-01-26,debit,Refund issued
+TXN0000650,Gbenga Yusuf,08113513701,"₦4,996,306.48",2024-06-18,credit,Wholesale order payment
+TXN0000037,Olabisi Nwankwo,08065038571,"₦3,334,631.07",2024-08-28,credit,Customer refund
+TXN0000642,Ronke Afolabi,09015077736,"₦676,002.18",2023-02-02,credit,Digital product sale
+TXN0000677,Gbenga Adeyemi,08157331935,"₦120,772.67",2025-02-21,credit,Logistics payment
+TXN0000572,Amaka Garba,07032297630,"₦1,865,384.47",2024-11-27,credit,Logistics payment
+TXN0000195,Olusegun Nwosu,08113431161,"₦1,197,035.13",2024-08-02,debit,Bank charges
+TXN0000326,Amina Adesanya,08165749933,"₦2,004,187.18",2024-07-10,debit,Export shipment receipt
+TXN0000724,Kunle Adesanya,08090537863,"(3,017,018)",2023-05-23,debit,Bank charges
+TXN0000103,Chiamaka Nwankwo,09025243275,"₦1,871,817.97",2025-08-29,credit,Retail sale - electronics
+TXN0000444,Babatunde Bello,08114065372,"₦3,883,971.11",2023-07-03,debit,Customer refund
+TXN0000040,Olusegun Chibuike,08143768844,,2023-05-30,credit,Commercial property rental
+TXN0000924,Yetunde Yusuf,08107248609,"₦404,049.33",2025-08-27,credit,Export shipment receipt
+TXN0000290,Chukwuemeka Ogunleye,09037802377,"₦4,185,475.22",2023-11-06,credit,Retail sale - electronics
+TXN0000689,Blessing Nwosu,07032093190,"₦4,681,271.12",2024-03-29,debit,Market stall daily takings
+TXN0000526,Funmilayo Nwachukwu,08108776491,"₦3,390,550.08",2023-11-02,credit,Penalty charge
+TXN0000823,Uchechukwu Adeyemi,08094599450,₦645106.72,2023-05-05,credit,Equipment deposit refund
+TXN0000722,Ikenna Yusuf,8159847472,"₦4,610,759.88",2024-11-07,debit,Product sales
+TXN0000283,,08104186600,"₦1,752,730.57",immediately,debit,Wholesale order payment
+TXN0000344,Blessing Chibuike,09054825775,"₦235,375.92",2025-05-03,debit,Annual service contract
+TXN0000520,Aisha Adebayo,N/A,"NGN 3,264,500",2025-03-10,debit,Wholesale payment
+TXN0000161,Kunle Adeyemi,08062158613,"₦1,969,821.61",2024-11-25,debit,Internet subscription
+TXN0000335,Ifeanyi Okafor,08061634721,"₦1,109,124.67",2024-08-20,debit,Commercial property rental
+TXN0000077,Uchechukwu Nwosu,07034745250,"₦4,187,460.88",2025-09-29,debit,Annual service contract
+TXN0000228,Funmilayo Okeke,08065837206,"₦2,289,574.00",2024-09-01,credit,Market stall daily takings
+TXN0000334,Musa Obi,09035718584,"₦271,848.93",2025-07-19,debit,Commercial property rental
+TXN0000845,Temi Okon,08113535586,"₦279,800.40",2023-10-21,credit,Commercial property rental
+TXN0000120,Emmanuel Okafor,09058770256,"₦1,819,807.85",2025-03-04,debit,Market stall daily takings
+TXN0000685,Uche Bakare,07064688532,"₦1,054,645.46",2024-10-13,debit,Overcharge reversal
+TXN0000746,Olusegun Adeyemi,08115557792,"₦1,029,484.27",2024-05-23,credit,Freelance project completion
+TXN0000141,Chiamaka Adesanya,08154960015,"₦3,013,306.83",2025-06-28,credit,Equipment deposit refund
+TXN0000089,Chukwuemeka Okeke,08162204724,"₦1,475,904.70",2023-12-26,debit,Equipment maintenance
+TXN0000865,Bimpe Fashola,07098158676,"₦3,706,553.16","July 19, 2025",debit,Refund issued
+TXN0000788,Olawale Musa,08090089321,"₦4,002,664.60",2023-09-21,credit,Retail sale - electronics
+TXN0000443,Biodun Martins,09057289551,"₦652,310.69",2024-02-10,credit,Annual service contract
+TXN0000725,Chidi Okonkwo,09051174060,"₦1,843,577",2025-04-21,credit,Refund issued
+TXN0000123,Tunde Okonkwo,09051567880,"₦2,117,320.13",2025-01-12,credit,B2B invoice settlement
+TXN0000113,Ngozi Nwankwo,08097719145,"₦4,598,888.87",2023-08-05,debit,Equipment maintenance
+TXN0000303,Biodun Olatunde,0703648,"₦3,899,260.76",2024-03-29,credit,Courier service payment
+TXN0000074,Chidi Okafor,0904203,"₦3,996,669.01",2024-09-28,debit,Retail sale - electronics
+TXN0000858,Abdullahi Mohammed,08079511018,"₦2,487,865.36",2023-10-20,debit,Annual service contract
+TXN0000534,Olusegun Nwagwu,09053678843,"₦3,132,507.99",2023-04-19,credit,Market stall daily takings
+TXN0000919,Blessing Eze,08064595680,"₦3,394,168.23",2025-07-09,credit,Courier service payment
+TXN0000780,Olusegun Okeke,08035101515,"₦818,890.49",2025-09-15,credit,Staff salary disbursement
+TXN0000585,Adaeze Fashola,08109981786,"₦2,021,743.01",2025-05-19,debit,Internet subscription
+TXN0000289,Uche Yusuf,09017901136,"₦3,305,369.75",2025-03-04,debit,Raw materials procurement
+TXN0000209,Precious Nwosu,09038230960,"₦2,765,412.11",2024-01-16,debit,Retail sale - electronics
+TXN0000843,Ifeanyi Okon,09059695157,"₦4,056,554.79",2023-06-28,credit,Staff salary disbursement
+TXN0000622,Fatima Bello,08153939985,"₦1,771,831.27",,debit,Bank charges
+TXN0000501,Chinwe Bakare,08070194661,"₦79,031.14",2025-09-23,credit,Retail sale - electronics
+TXN0000007,Temi Ibrahim,08150938483,"₦160,985.17",2024-07-02,debit,Staff salary disbursement
+TXN0000936,Adewale Nwachukwu,0708-653-3541,"₦170,900.67",29.06.2025,credit,Contract milestone payment
+TXN0000896,Temi Nwosu,07091255341,"₦3,231,527.44",2025-06-10,debit,Staff salary disbursement
+TXN0000553,Kunle Nwagwu,08077950805,"₦2,219,578.33",2024-08-20,credit,Digital product sale
+TXN0000041,Gbenga Martins,08112475836,"₦28,221.32",2023-08-07,credit,Wholesale order payment
+TXN0000613,Ifeanyi Adeola,08062690114,"₦2,531,919.40",2024-10-31,credit,Internet subscription
+TXN0000029,Tunde Eze,08132710895,"₦2,758,626.27",2023-01-20,credit,Annual service contract
+TXN0000173,Olusegun Olatunde,08154788474,"₦4,539,730.83",2024-04-20,credit,Penalty charge
+TXN0000965,Ifeoma Bakare,07034709366,"₦4,754,860.68",2024-05-26,debit,B2B invoice settlement
+TXN0000566,Tunde Abdullahi,08096405029,"₦2,453,182.80",2024-09-10,debit,Petty cash reimbursement
+TXN0000212,Amaka Adesanya,08055443037,"₦62,196.90",2023-06-23,credit,Stationery and printing
+TXN0000099,Fatima Bakare,09028826250,"₦318,258.41",2025-01-11,credit,Contract milestone payment
+TXN0000145,Ngozi Adeyemi,08098372568,"₦4,567,755.76",2024-06-17,credit,Freelance project completion
+TXN0000286,Biodun Fashola,07098098979,"₦2,156,901.01",2025-06-08,credit,B2B invoice settlement
+TXN0000683,Chukwuemeka Okafor,09034852800,"₦837,324.68",2025-09-14,debit,Fuel and transport
+TXN0000790,Maryam Olatunde,07067464523,"₦2,452,468.90",2024-12-22,credit,Commercial property rental
+TXN0000335,Ifeanyi Okafor,08061634721,"₦1,109,124.67",2024-08-20,debit,Commercial property rental
+TXN0000888,Emeka Ogundimu,09054269818,"NGN 964,630",2025-11-26,credit,Staff salary disbursement
+TXN0000266,Suleiman Afolabi,08140676621,"₦4,282,938.07",2024-05-23,debit,Equipment maintenance
+TXN0000296,Ikenna Adeyinka,09024431477,"₦2,428,181.17",2023-03-18,debit,Refund issued
+TXN0000174,Obinna Nwosu,08036660463,"₦931,965.00",2024-08-15,credit,Bank charges
+TXN0000960,Yetunde Eze,08117386629,"₦2,269,088.05",2025-10-18,debit,Courier service payment
+TXN0000797,Chiamaka Bello,08095335094,"₦1,948,121.87",2025-12-24,debit,Petty cash reimbursement
+TXN0000499,Amaka Nwachukwu,08140523193,"₦3,511,258.30",2024-10-13,debit,Product sales
+TXN0000281,Emeka Durosinmi,07086569981,"₦3,854,266.55",2024-01-08,credit,Overcharge reversal
+TXN0000295,Chidinma Bello,09021887752,"₦741,424.61",2023-07-25,credit,Export shipment receipt
+TXN0000837,Chidi Ibrahim,09011885904,"₦4,953,844.88",2024-07-31,debit,Logistics payment
+TXN0000170,Amaka Okafor,+2348074872986,"₦1,732,144.39",2024-06-09,credit,Staff salary disbursement
+TXN0000292,Patience Yusuf,08056623718,"₦3,571,671.34",2025-11-24,credit,Logistics payment
+TXN0000356,Ikenna Okafor,07091060950,"₦2,928,247.26",2023-05-29,credit,Bank charges
+TXN0000102,Zainab Obi,08069249870,"₦1,075,507.82",2024-04-12,debit,Product sales
+TXN0000883,Ikenna Adesanya,2347086415688,"₦4,917,079.25",2025-01-03,credit,Bank charges
+TXN0000631,Tochukwu Eze,07097601790,"₦3,657,860.31",2023-09-22,credit,Export shipment receipt
+TXN0000957,Chinwe Nwachukwu,08051281408,"₦2,718,459.15",2025-01-01,credit,Contract milestone payment
+TXN0000285,Chidi Adeyemi,08154380995,"₦371,464.91",2025-02-07,credit,Annual service contract
+TXN0000532,Nkechi Nwosu,08073458794,"₦1,355,113.26",2024-05-04,credit,Freelance project completion
+TXN0000441,Chukwuemeka Nwankwo,07069477665,"₦2,512,256.85",2023-04-14,debit,Contract milestone payment
+TXN0000216,Funmilayo Nwankwo,08148237735,"₦3,909,980.86",2024-07-28,debit,Raw materials procurement
+TXN0000749,Abdullahi Chibuike,08144787427,"₦4,838,645.19",2025-09-12,debit,Product sales
+TXN0000753,Segun Igwe,09045164208,"₦2,941,750.87",2023-03-21,credit,Product sales
+TXN0000043,Olabisi Yusuf,09057159521,"₦2,739,585.82",2025-08-30,credit,Fuel and transport
+TXN0000147,Aisha Adesanya,07064871470,"₦4,256,884.57",2023-12-23,credit,Logistics payment
+TXN0000183,Adewale Adebayo,08039375061,"₦4,034,673.31",2025-03-21,credit,Equipment deposit refund
+TXN0000327,Suleiman Nwachukwu,08070983923,"₦4,221,827.06",2025-09-15,debit,Wholesale order payment
+TXN0000394,Olawale Nwosu,08155931382,"₦2,868,776.24",2024-01-25,credit,Walk-in retail customer
+TXN0000331,Suleiman Eze,09048318729,"₦374,788.78",2024-05-08,debit,Office supplies purchase
+TXN0000293,Emmanuel Nwosu,08093554926,"₦631,366.90",2025-06-10,credit,Fuel and transport
+TXN0000437,Nkechi Durosinmi,08139288926,"₦2,853,555.69",13.07.2023,credit,Refund issued
+TXN0000795,Biodun Onyekachi,08154584424,"₦3,990,587.78",2023-07-20,credit,Product sales
+TXN0000594,Chinwe Chibuike,08113936305,"₦2,962,862.07",2023-05-15,credit,B2B invoice settlement
+TXN0000941,Patience Nwankwo,08113969777,"₦4,403,836.68",2025-02-25,debit,Penalty charge
+TXN0000531,Chukwuemeka Bakare,08066310431,"₦78,643.82",01/14/2023,debit,Customer refund
+TXN0000578,Ngozi Adesanya,08074653591,"₦1,739,508.79",2025-10-22,credit,Equipment maintenance
+TXN0000050,Patience Adeyemi,07060873851,"₦1,750,126.74",2023-03-24,credit,Staff salary disbursement
+TXN0000884,Ifeoma Yusuf,09014370124,"₦1,375,186.64",2023-02-17,credit,Logistics payment
+TXN0000506,Patience Adebayo,08157063478,"₦4,888,813.69",10-December-2023,debit,Equipment deposit refund
+TXN0000305,Festus Nwosu,09026316209,"₦2,295,260.60",2024-09-10,debit,Stationery and printing
+TXN0000238,Precious Nwosu,09026294347,"₦3,168,322.00",2023-07-10,debit,Commercial property rental
+TXN0000100,Olabisi Eze,09055060517,"₦4,820,148.90",2025-09-07,debit,Market stall daily takings
+TXN0000287,Adaeze Okon,07069061801,"₦1,407,974.61",2023-04-12,debit,Refund issued
+TXN0000603,Suleiman Ogunleye,07093961601,"₦568,236.10",2024-05-17,debit,Contract milestone payment
+TXN0000830,Bimpe Nwosu,08109758699,"₦4,291,177.57",2025-07-02,debit,Raw materials procurement
+TXN0000698,Emmanuel Bello,08147245056,"₦3,387,983.51",2024-08-26,debit,Logistics payment
+TXN0000181,Ifeanyi Onyekachi,08059465180,"₦4,143,955.88",2024-02-19,credit,Wholesale order payment
+TXN0000450,Ifeanyi Obi,08158131281,"₦2,658,037.45",2025-10-22,credit,Office supplies purchase
+TXN0000329,Emmanuel Eze,08054389135,"₦62,294.88",2025-12-10,credit,Market stall daily takings
+TXN0000389,Maryam Okafor,08051512732,"₦3,630,830.48",2024-12-13,debit,Walk-in retail customer
+TXN0000870,,07093331283,"₦3,339,978.46",2024-10-25,debit,Payment received for consulting services
+TXN0000964,Blessing Yusuf,08148971807,"₦2,863,226.46",2025-11-28,debit,Contract milestone payment
+TXN0000892,Zainab Musa,08135347715,"₦3,036,674.60",2024-12-23,credit,Contract milestone payment
+TXN0000379,Emeka Okafor,09028758448,"₦4,374,184.09",2025-05-28,debit,Export shipment receipt
+TXN0000805,Nkechi Nwachukwu,08145019373,₦1324121.56,2025-03-17,debit,Penalty charge
+TXN0000608,Musa Nwosu,09036851404,"₦2,947,609.98",2025-02-06,credit,B2B invoice settlement
+TXN0000008,Funmilayo Obi,09032396987,"₦1,233,514.22",2024-06-22,debit,Wholesale payment
+TXN0000156,Segun Eze,07061781470,"₦2,332,629.60",2024-05-22,credit,Bank charges
+TXN0000086,Zainab Durosinmi,08137664433,"₦996,485.39",2025-09-16,debit,Stationery and printing
+TXN0000522,Nkechi Nwosu,08069516773,"₦4,958,011.10",2024-09-12,credit,Raw materials procurement
+TXN0000604,Zainab Adeola,08033388838,"₦682,584.93",2024-07-22,credit,Overcharge reversal
+TXN0000785,Gbenga Obi,0905377,"₦4,936,753.00",2023-07-13,credit,Product sales
+TXN0000742,Precious Durosinmi,09012230219,"₦3,176,949.58",2024-10-13,debit,Retail sale - electronics
+TXN0000188,Obinna Adeyemi,07034037710,₦504933.12,2023-04-10,credit,Product sales
+TXN0000954,Ronke Bakare,09027161079,"₦578,358.21",2025-01-23,debit,Customer refund
+TXN0000138,Chukwuemeka Nwankwo,08148646701,"₦4,077,122.70",2023-03-16,credit,Bank charges
+TXN0000717,Nneka Obi,08061197032,"₦2,730,357.29",2024-11-05,debit,Staff salary disbursement
+TXN0000489,Ifeanyi Fashola,07061317776,"₦3,778,836.81",2023-09-27,debit,Logistics payment
+TXN0000776,Ronke Eze,07095371047,"₦4,951,680.39",2025-09-06,credit,Petty cash reimbursement
+TXN0000297,Kunle Durosinmi,09010650662,"₦4,394,848.68",2023-04-11,debit,Wholesale payment
+TXN0000447,Chidi Okafor,08151866934,"₦2,356,215.92",2024-03-09,debit,Annual service contract
+TXN0000759,Babatunde Okonkwo,2349015169066,"4,082,039 NGN",2025-05-05,debit,Equipment deposit refund
+TXN0000461,Blessing Yusuf,08156612751,"₦3,712,468.04",2025-12-11,credit,Equipment maintenance
+TXN0000956,Fatima Mohammed,08032125939,"₦1,413,338.59",2024-05-15,credit,Freelance project completion
+TXN0000880,Rotimi Adeola,08119323762,"₦963,705.69",2023-04-16,debit,Refund issued
+TXN0000904,Rotimi Nwosu,09044706707,"₦3,654,457.47",2024-06-24,credit,Raw materials procurement
+TXN0000364,Tochukwu Nwosu,09037471866,"₦1,527,706.25",2023-12-26,credit,Fuel and transport
+TXN0000757,Blessing Martins,07081348021,"₦944,521.85",2025-05-24,debit,Equipment maintenance
+TXN0000076,Temi Garba,09013197911,"₦2,541,450.34",2023-05-23,debit,B2B invoice settlement
+TXN0000047,Obinna Nwagwu,07063700025,"₦1,365,040.09",2025-03-07,debit,Equipment deposit refund
+TXN0000740,Olawale Okafor,09015 305 630,"₦2,294,150.27",2024-07-24,debit,Office supplies purchase
+TXN0000111,Kayode Olatunde,08152013003.0,"₦878,886.16",2024-04-16,debit,Retail sale - electronics
+TXN0000632,Bimpe Bello,08059179758,"₦1,907,263.95",2023-12-31,debit,Retail sale - electronics
+TXN0000026,Aisha Chibuike,08164781295,"₦4,168,807.90",,debit,Penalty charge
+TXN0000808,Gbenga Okafor,08074196564,"₦1,977,096.45",2025-05-27,debit,Logistics payment
+TXN0000836,Chiamaka Nwagwu,08141720773,"₦4,182,498.68",32/13/2026,debit,Refund issued
+TXN0000345,Babatunde Ogunleye,08107433377,"₦4,557,476.14",2025-01-23,credit,Internet subscription
+TXN0000122,Chinwe Garba,08165204824,"₦3,492,550.57",2023-06-23,debit,Overcharge reversal
+TXN0000933,Ngozi Eze,09036555091,"₦609,496.17",2024-01-12,debit,Fuel and transport
+TXN0000381,Ifeanyi Adeyemi,07039697015,"₦2,599,049.35",2024-02-25,debit,Customer refund
+TXN0000248,Abdullahi Yusuf,07094780177,"₦3,452,535.14",2024-09-09,credit,Equipment deposit refund
+TXN0000571,Precious Nwosu,08062804075,"₦4,362,279.45",2024-09-08,debit,Logistics payment
+TXN0000714,Funmilayo Okonkwo,08147130700,"₦2,857,066.25",2025-02-05,credit,Refund issued
+TXN0000412,Ikenna Yusuf,08168080774,"₦4,023,636.48",2025-01-19,credit,Bank charges
+TXN0000131,Tochukwu Garba,08070642620,"₦4,148,893.03",2023-10-12,debit,Contract milestone payment
+TXN0000363,Bimpe Adeola,08090081065,"₦3,928,407.73",2025-06-12,debit,Refund issued
+TXN0000433,Chinwe Chibuike,07083001408,"₦2,790,928.96",2025-01-03,debit,Wholesale payment
+TXN0000398,Kunle Okafor,08097670476,"₦3,491,373.72",18-Jan-2023,debit,Stationery and printing
+TXN0000543,Yetunde Adebayo,07037009048,"₦200,773.37",,debit,Petty cash reimbursement
+TXN0000528,Chiamaka Bello,07092863692,"₦320,256.10",2023-08-22,credit,Retail sale - electronics
+TXN0000136,Ifeoma Yusuf,08069762717,"  ₦  1,662,927  ",2024-11-24,credit,Fuel and transport
+TXN0000075,Uche Bello,08062583206,"₦3,583,158.33",2024-07-13,debit,Petty cash reimbursement
+TXN0000949,Ikenna Durosinmi,08069777300,"₦4,586,997.99",32/13/2026,debit,Staff salary disbursement
+TXN0000707,Olusegun Onyekachi,08030498041,"₦1,420,862.37",2024-06-20,debit,Digital product sale
+TXN0000025,Olusegun Mohammed,07037688755,"₦2,815,186.73",2024-03-12,credit,Penalty charge
+TXN0000442,Rotimi Eze,08053725978,"₦3,931,948.31",2024-11-19,credit,Annual service contract
+TXN0000854,Olusegun Olatunde,09018392233,"₦3,759,335.43",2023-09-23,credit,B2B invoice settlement
+TXN0000035,Olawale Okeke,08130641849,"₦2,173,101.51",2024-10-04,credit,Product sales
+TXN0000130,Fatima Martins,09056274032,"₦4,972,629.49",2023-02-27,credit,Fuel and transport
+TXN0000104,Babatunde Adeyemi,08162182975,"₦2,932,532.18",2024-11-06,debit,Raw materials procurement
+TXN0000761,Babatunde Nwosu,08104351203,"₦4,358,141.93",2023-08-12,credit,Retail sale - electronics
+TXN0000482,Olawale Nwachukwu,08160627384,"₦4,566,812.55",2023-02-21,credit,Staff salary disbursement
+TXN0000729,Ifeanyi Yusuf,09012938131,"₦898,300.76",2025-06-03,credit,Commercial property rental
+TXN0000568,Ronke Obi,08110477187,"₦1,386,446.56",2023-05-17,debit,Stationery and printing
+TXN0000784,Chinwe Okonkwo,08057779155,"₦3,251,729.53",2025-06-30,credit,Logistics payment
+TXN0000270,Rotimi Adeola,09018323619.0,"₦864,449.66",2024-01-19,debit,Wholesale payment
+TXN0000917,Segun Bello,07035916088,"₦1,669,027.48",2025-09-18,credit,Refund issued
+TXN0000124,Gbenga Abdullahi,08112307963,"₦1,479,312.61",2025-11-05,credit,Market stall daily takings
+TXN0000171,Halima Adesanya,08132303058,"₦3,704,584.44",2023-04-14,credit,Overcharge reversal
+TXN0000016,Fatima Ibrahim,08050527021,"₦354,751.32",2025-09-21,credit,Equipment deposit refund
+TXN0000465,Adewale Okeke,08107628318,"₦1,620,711.86",2023-12-02,credit,Retail sale - electronics
+TXN0000185,Olawale Okafor,08077052503,"₦4,456,722.36",2025-02-12,credit,Overcharge reversal
+TXN0000203,Funmilayo Adesanya,08166812009,"₦1,216,417.87",2024-09-06,credit,Overcharge reversal
+TXN0000792,Tunde Yusuf,07097080237,"₦1,275,209.37",2023-12-01,credit,Courier service payment
+TXN0000648,Chidinma Afolabi,08157859576,"₦1,467,323.51",2025-05-03,debit,Export shipment receipt
+TXN0000507,Kayode Bello,09049699597,"₦258,573.61",2023-02-25,credit,Refund issued
+TXN0000369,Nneka Mohammed,08136198093,"₦3,343,093.71",2025-01-09,debit,Wholesale payment
+TXN0000152,Temi Nwosu,08075080553,"₦467,595.32",2023-11-12,debit,Fuel and transport
+TXN0000911,Maryam Adeola,08060836704,"₦4,794,879.10",2023-04-19,debit,Walk-in retail customer
+TXN0000432,Maryam Eze,08055098672,"₦1,079,892.37",2023-07-27,debit,Staff salary disbursement
+TXN0000419,Funmilayo Mohammed,07067887754,"₦4,478,547.04",2025-02-20,credit,Internet subscription
+TXN0000084,Maryam Okon,07083020853,"₦395,302.27",2024-05-08,credit,Walk-in retail customer
+TXN0000121,Precious Obi,08151105817,"₦2,790,037.08",2024-05-31,credit,B2B invoice settlement
+TXN0000322,Adaeze Okafor,08138776935,"₦1,789,930.22",date unknown,debit,B2B invoice settlement
+TXN0000350,Olusegun Adeyemi,09057966781,"₦4,118,530.16",2023-01-19,debit,Contract milestone payment
+TXN0000294,Bimpe Yusuf,08051460078,"₦1,987,076.29",2024-07-19,credit,Export shipment receipt
+TXN0000815,Precious Garba,08112021003,"₦192,312.97",2023-10-27,credit,Retail sale - electronics
+TXN0000267,Olumide Ogunleye,08090521470,"₦4,273,079.22",2024-05-26,credit,Export shipment receipt
+TXN0000621,,08075423167,"₦1,988,074.80",2025-02-24,debit,Retail sale - electronics
+TXN0000142,Amaka Adeyemi,09024606274,"₦3,957,493.41",2025-04-11,credit,Payment received for consulting services
+TXN0000682,Emmanuel Adesanya,09053413440,"₦712,263.97",2023-12-11,debit,Penalty charge
+TXN0000599,Aisha Obi,08148466446,"₦2,164,835.97",2024-02-14,debit,Freelance project completion
+TXN0000691,Precious Martins,08064653119,"₦2,470,309.60",2023-12-26,credit,Equipment deposit refund
+TXN0000418,Tochukwu Okon,08148361693,"₦2,318,690.49",2024-11-07,credit,Office supplies purchase
+TXN0000796,Uche Nwosu,09055143048,"₦4,034,087.42",2024-12-15,debit,Annual service contract
+TXN0000251,Fatima Martins,09054806467,"₦2,505,494.30",2025-04-03,credit,Courier service payment
+TXN0000551,Kunle Nwagwu,08147582938,"₦3,999,619.38",2023-05-15,debit,Retail sale - electronics
+TXN0000129,Suleiman Nwosu,09038612629,"₦2,187,644.06",2024-03-30,debit,Penalty charge
+TXN0000847,Emeka Adebayo,09022511838,"₦2,349,088.80",2025-12-16,debit,Petty cash reimbursement
+TXN0000848,Tochukwu Okafor,07034811186,"₦300,473.99",2023-12-22,credit,Product sales
+TXN0000584,Emmanuel Bello,08052000143,"₦2,003,421.13",2023-07-28,credit,Retail sale - electronics
+TXN0000905,Ifeoma Okonkwo,08101308903,"₦2,473,281.45",2024-03-18,debit,Staff salary disbursement
+TXN0000418,Tochukwu Okon,08148361693,"₦2,318,690.49",2024-11-07,credit,Office supplies purchase
+TXN0000806,Festus Eze,08037768806,"₦4,241,834.73",2023-01-13,debit,Bank charges
+TXN0000460,Olawale Okafor,07098219877,"₦4,333,941.14",2025-05-25,credit,Freelance project completion
+TXN0000236,Amaka Nwagwu,08139039036,"₦4,895,011.28",2024-07-01,credit,Refund issued
+TXN0000620,Obinna Nwosu,0902-244-8514,"₦1,177,810.38",2024-05-23,debit,Retail sale - electronics
+TXN0000496,Chinwe Bello,08053650919,"₦4,436,364.05",2023-01-01,credit,Contract milestone payment
+TXN0000670,Maryam Garba,08066232188,"₦1,872,611.57",2023-02-27,credit,Export shipment receipt
+TXN0000915,Emeka Musa,08167949550,"₦2,441,792.55",13/08/2023,debit,Fuel and transport
+TXN0000079,Chukwuemeka Nwankwo,09046395997,"₦3,318,612.30",2023-11-08,credit,Refund issued
+TXN0000518,Blessing Igwe,08151007616,"₦4,064,097.92",2023-05-23,credit,Freelance project completion
+TXN0000574,Aisha Nwachukwu,08070291577,"₦1,558,211.54",2025-06-24,debit,Wholesale order payment
+TXN0000361,Temi Bello,07061227162,"₦337,280.11",2025-09-24,debit,Refund issued
+TXN0000082,Olusegun Olatunde,07060602286,"₦1,174,233.83",2024-08-11,credit,Customer refund
+TXN0000927,Zainab Obi,08078834402,"₦1,566,645.68",2025-01-02,debit,Contract milestone payment
+TXN0000420,Blessing Okafor,09034146693,"₦168,034.70",2023-07-12,credit,Petty cash reimbursement
+TXN0000902,Emeka Durosinmi,08034356836,"-215,859",2023-06-03,debit,Courier service payment
+TXN0000951,Olabisi Durosinmi,08035802325,"₦4,749,563.96",2023-06-15,debit,Refund issued
+TXN0000456,Yetunde Yusuf,07035346688,"₦2,070,493.76",2025-06-26,debit,Refund issued
+TXN0000247,Chiamaka Bakare,08069891408,"₦1,758,002.43",2023-10-14,credit,Walk-in retail customer
+TXN0000710,Tunde Abdullahi,08108934785,"₦1,871,589.38",2024-05-15,credit,Digital product sale
+TXN0000119,Uchechukwu Garba,08037558523,"₦4,495,684.61",2023-06-22,credit,Office supplies purchase
+TXN0000767,Kunle Okafor,08118129167,"₦3,063,155.43",2025-05-26,debit,Market stall daily takings
+TXN0000323,Emeka Okonkwo,08051852723,"₦3,345,275.14",2023-07-04,credit,Equipment deposit refund
+TXN0000467,Chukwuemeka Okafor,08095623607,"₦3,297,821.94",2023-10-24,credit,Customer refund
+TXN0000237,Obinna Bello,08132128830,"₦663,887.94",2024-10-21,debit,Petty cash reimbursement
+TXN0000371,Aisha Bello,08136313749,"₦1,114,884.82",2024-12-07,debit,Wholesale payment
+TXN0000787,Ikenna Bello,09041072595,"₦2,923,815.34",2023-09-12,credit,Market stall daily takings
+TXN0000819,Chiamaka Okonkwo,07039257134,"₦651,975.28",2025-01-10,debit,Walk-in retail customer
+TXN0000249,Festus Bello,08118302838,"₦1,205,788.24",2023-05-26,credit,Raw materials procurement
+TXN0000337,Olusegun Okon,08039878611,"₦4,458,825.90",2025-10-29,debit,Payment received for consulting services
+TXN0000250,Tunde Igwe,07087060918,"₦3,414,868.77",05/30/2023,credit,Courier service payment
+TXN0000301,Chukwuemeka Bello,08036046090,"₦1,370,250.50",2025-10-31,credit,Market stall daily takings
+TXN0000590,Uche Igwe,09035277427,"N2,213,059",2024-09-12,credit,Petty cash reimbursement
+TXN0000857,Amina Musa,09055727998,"₦656,422.27",32/13/2026,credit,Staff salary disbursement
+TXN0000200,Olusegun Okafor,09022306725,"₦1,157,551.24",2023-01-19,debit,Raw materials procurement
+TXN0000276,Ifeanyi Durosinmi,08169523609,"₦2,815,762.90",2025-10-05,credit,Petty cash reimbursement
+TXN0000325,Kunle Nwankwo,09021944497,"N3,791,141",2023-12-16,debit,Freelance project completion
+TXN0000452,Uchechukwu Nwosu,08034323142,"₦4,452,065.23",2023-03-02,debit,Walk-in retail customer
+TXN0000533,Gbenga Adeyemi,08055053293,"₦23,347.92",2023-08-29,credit,Freelance project completion
+TXN0000538,Ifeoma Adeyemi,09023354702,"₦1,103,703.46",2025-09-19,debit,Refund issued
+TXN0000676,Ikenna Nwosu,07034613105,"₦1,226,810.83",2025-06-28,debit,Product sales
+TXN0000484,Adewale Igwe,9051943405,"₦3,435,418.13",2023-06-28,credit,Logistics payment
+TXN0000622,Fatima Bello,08153939985,"₦1,771,831.27",,debit,Bank charges
+TXN0000053,Precious Chibuike,08065059717,"₦3,002,257.87",2023-03-26,debit,Market stall daily takings
+TXN0000818,Bimpe Okonkwo,08147919821,"₦3,032,805.86",2024-05-31,debit,B2B invoice settlement
+TXN0000541,Suleiman Eze,07092851044,"₦2,764,001.81",2025-04-23,debit,Digital product sale
+TXN0000900,Funmilayo Yusuf,09038276815,"₦4,835,779.06",2025-02-04,credit,Payment received for consulting services
+TXN0000868,Obinna Bello,08104352802,"₦269,184.54",2025-05-27,debit,Wholesale order payment
+TXN0000125,Nkechi Adeyemi,08076320310,"₦904,639.41",2023-12-06,credit,Customer refund
+TXN0000751,Olumide Musa,07062563536,"₦878,908.74",2024-09-18,debit,Annual service contract
+TXN0000552,Olawale Olatunde,08051834838,"₦560,566.89",2023-11-05,credit,Bank charges
+TXN0000429,Olabisi Olatunde,08156875379,"₦552,765.44","May 17, 2023",credit,Digital product sale
+TXN0000752,Aisha Fashola,08077872850,"  ₦  4,580,702  ",2025-02-05,debit,Product sales
+TXN0000562,Kunle Okonkwo,08058586369,"₦2,452,581.57",2025-11-13,debit,Product sales
+TXN0000646,Gbenga Eze,07088185628,₦303993.06,2024-10-08,debit,Wholesale payment
+TXN0000589,Gbenga Olatunde,09054390014,"₦4,047,503.25",2023-02-06,credit,Customer refund
+TXN0000516,Musa Musa,08062012881,"₦3,023,626.58",2024-01-14,credit,Courier service payment
+TXN0000579,Chiamaka Okeke,07038872441,"₦958,141.83",2023-01-09,credit,Penalty charge
+TXN0000230,Precious Nwagwu,08099309888,"₦1,444,529.45",2025-07-12,debit,Payment received for consulting services
+TXN0000958,Segun Okafor,07064910412,"₦1,221,406.86",2024-10-15,credit,Office supplies purchase
+TXN0000080,Chidinma Fashola,08067387112,"N4,552,253",2025-04-19,credit,Retail sale - electronics
+TXN0000081,Kayode Fashola,07096668663,"₦4,258,900.58",2025-12-28,debit,Overcharge reversal
+TXN0000665,Ifeanyi Adebayo,08076336179,"₦1,238,542.84",2024-01-30,debit,Contract milestone payment
+TXN0000781,Babatunde Abdullahi,07036077140,"₦2,878,622.64",2023-10-30,debit,Market stall daily takings
+TXN0000391,Kayode Nwagwu,07084196677,"₦4,830,294.25",2024-05-13,debit,Market stall daily takings
+TXN0000344,Blessing Chibuike,09054825775,"₦235,375.92",2025-05-03,debit,Annual service contract
+TXN0000744,Zainab Fashola,08111331937,"₦1,872,930.88",2023-11-07,credit,Walk-in retail customer
+TXN0000673,Emmanuel Garba,08151498456,"₦3,322,679.31",2024-04-21,debit,Annual service contract
+TXN0000034,Aisha Okafor,08135891254,"₦1,998,692.08",2024-11-09,credit,Wholesale payment
+TXN0000597,Segun Adeola,08108337466,"₦4,870,549.27",2024-03-14,credit,Bank charges
+TXN0000851,Festus Martins,09012765293,"₦1,857,704.95",2024-07-06,credit,Raw materials procurement
+TXN0000388,Chukwuemeka Onyekachi,08110004819,"₦434,670.64",2025-03-29,debit,Product sales
+TXN0000221,Zainab Obi,07031654343,"₦2,553,625.86",2024-03-28,debit,Contract milestone payment
+TXN0000963,Kayode Fashola,07083633007,"₦1,705,051.45",2025-06-07,credit,Export shipment receipt
+TXN0000353,Nkechi Nwagwu,07060122986,"₦1,054,301.98",2024-03-12,debit,Fuel and transport
+TXN0000730,Funmilayo Durosinmi,08034021419,"₦790,082.15",2024-08-20,credit,Commercial property rental
+TXN0000596,Bimpe Igwe,07086548160,"₦489,079.50",2024-02-26,debit,Wholesale order payment
+TXN0000803,Chinwe Bello,07090710615,"₦4,823,254.60",2025-12-08,credit,Retail sale - electronics
+TXN0000521,Emeka Eze,09048021848,"₦4,220,323.74",2023-05-24,credit,Product sales
+TXN0000760,Olawale Onyekachi,08092253718,"₦910,330.67",2025-07-11,credit,Wholesale order payment
+TXN0000800,Nneka Yusuf,08055128149,"₦1,564,028.19",2023-06-12,credit,Retail sale - electronics
+TXN0000733,Chukwuemeka Okafor,08131924056,"₦682,834.62",2025-08-08,credit,Retail sale - electronics
+TXN0000524,Ronke Adeyinka,09041423756,"₦2,190,199.75",2023-03-15,credit,Petty cash reimbursement
+TXN0000321,Olabisi Musa,08077026730,"₦525,018.73",2023-08-30,credit,Petty cash reimbursement
+TXN0000828,Olabisi Olatunde,08150960720,"₦52,535.75",2024-07-26,credit,Annual service contract
+TXN0000217,Rotimi Abdullahi,07089154137,N/A,2025-06-16,credit,Fuel and transport
+TXN0000624,Maryam Adeola,08074368887,"₦221,288.73",2024-07-29,debit,Bank charges
+TXN0000109,Fatima Afolabi,08054565128,"₦2,120,361.86",2025-04-28,credit,Raw materials procurement
+TXN0000027,Tunde Ogunleye,08061795765,"₦777,661.82",2024-03-07,credit,Market stall daily takings
+TXN0000606,Chinwe Adesanya,09012358208,"₦2,855,081.41",2023-09-05,debit,Petty cash reimbursement
+TXN0000934,Emmanuel Okonkwo,07092066894,"₦3,181,167.73",2024-05-07,credit,Petty cash reimbursement
+TXN0000154,Gbenga Eze,07064859883,"₦1,510,819.52",2025-04-11,credit,Commercial property rental
+TXN0000953,Ngozi Okafor,08108962151,"₦1,897,252.25",2023-02-07,credit,Product sales
+TXN0000298,Tochukwu Yusuf,08144703436,"₦4,291,244.80",2024-04-11,debit,Internet subscription
+TXN0000046,Obinna Igwe,07080327691,"₦3,828,090.08",2023-01-13,debit,Internet subscription
+TXN0000378,Chiamaka Nwosu,09040654924,"₦2,657,384.04",2023-07-10,credit,Wholesale payment
+TXN0000165,Nkechi Okeke,07083817541,"₦2,917,824.62",2025-02-17,credit,Office supplies purchase
+TXN0000032,Olawale Adeyemi,08156907400,"₦4,320,388.11",2024-06-30,credit,Product sales
+TXN0000637,Tunde Afolabi,08144171713,"1,477,760 NGN",2023-04-03,debit,Customer refund

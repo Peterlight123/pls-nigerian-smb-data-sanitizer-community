@@ -1,0 +1,48 @@
+transaction_id,customer_name,phone,amount,transaction_date,transaction_type,description
+TXN001,Emeka Okafor,08031234567,₦150000.00,12/05/2025,credit,Payment received for consulting services
+TXN002,Ngozi Adeyemi,+2347051234567,"NGN 30,000",2025-06-01,debit,Office supplies purchase
+TXN003,Chukwuemeka Eze,0803 456 7890,"₦250,000",May 03 2025,credit,Retail sale - electronics
+TXN004,Fatima Bello,09021234567,N8500,2025-07-22,debit,Logistics payment
+TXN005,Aisha Mohammed,8051234567.0,"(25,000)",22/07/2025,debit,Refund issued
+TXN006,Biodun Adesanya,(0812)3456789,"1,500,000",July 14 2025,credit,Wholesale order payment
+TXN007,Chiamaka Obi,07041234567,N 45000,14-Jul-2025,debit,Staff salary disbursement
+TXN008,,08091234567.0,₦7500,2025-08-09,credit,Walk-in retail customer
+TXN009,Uche Nwachukwu,invalid_number,"NGN 12,000",09/08/2025,debit,Courier service payment
+TXN010,Tunde Bakare,+2348021234567,-5000,2025-08-15,debit,Bank charges
+TXN011,Yetunde Adeyemi,08031234567,"₦1,200,000.00",August 20 2025,credit,B2B invoice settlement
+TXN012,Suleiman Garba,0703-456-7890,"45,000 NGN",20/08/2025,debit,Raw materials procurement
+TXN013,Olawale Ogundimu,2348041234567,₦99000,2025-09-01,credit,Product sales
+TXN014,Adaeze Nwosu,07061234567,(8000),01/09/2025,debit,Customer refund
+TXN015,Musa Abdullahi,08071234567.0,"N 650,000",2025-09-10,credit,Contract milestone payment
+TXN016,Nneka Okonkwo,,₦3200,September 10 2025,credit,Petty cash reimbursement
+TXN017,Ifeoma Obi,0815-1234-567,NGN 180000,10-Sep-2025,debit,Equipment maintenance
+TXN018,Kayode Adebayo,08091234568,"₦2,750,000",2025-09-18,credit,Annual service contract
+TXN019,Halima Yusuf,0901 234 5678,"15,000",18/09/2025,debit,Stationery and printing
+TXN020,Chidi Nwankwo,+2347011234567,₦87500,2025-10-02,credit,Freelance project completion
+TXN001,Emeka Okafor,08031234567,₦150000.00,12/05/2025,credit,Payment received for consulting services
+TXN021,Olumide Fashola,08031111111,"-₦4,500",October 02 2025,debit,Overcharge reversal
+TXN022,Bimpe Adeyinka,not_a_phone,"₦22,000",02-Oct-2025,credit,Market stall daily takings
+TXN023,Tochukwu Onyekachi,09030000000,N1000000,2025-10-15,credit,Commercial property rental
+TXN024,Amaka Igwe,0807 987 6543,"(100,000)",15/10/2025,debit,Equipment deposit refund
+TXN025,Segun Martins,07012345678,₦45000,bad-date-value,debit,Internet subscription
+TXN026,Blessing Okon,08023456789,"NGN 200,000",2025-11-01,credit,Export shipment receipt
+TXN027,,07034567890,"₦33,500",November 01 2025,debit,Fuel and transport
+TXN028,Funmilayo Adeola,08045678901,₦9900,01/11/2025,credit,Digital product sale
+TXN029,Obinna Okafor,0812-3456-789,"N 560,000",2025-11-12,credit,Wholesale payment
+TXN030,Zainab Ibrahim,09011234567,"(12,000)",12-Nov-2025,debit,Penalty charge
+TXN031,Emmanuel Chibuike,08061234567,₦88000.50,2025-11-20,credit,Software subscription
+TXN032,Adewale Ogunleye,invalid,"₦17,000",20/11/2025,debit,Cleaning service
+TXN033,Patience Nwosu,+2348091234567,"2,300,000",2025-12-01,credit,Year-end B2B settlement
+TXN034,Gbenga Olatunde,08071111234,N 5500,December 01 2025,debit,Printer cartridge replacement
+TXN035,Uchechukwu Eze,07021234567,"₦150,000",01-Dec-2025,credit,Project advance payment
+TXN036,Maryam Bello,,₦750,2025-12-10,credit,Single product retail
+TXN037,Ikenna Nwagwu,08031234560,"-₦3,000",10/12/2025,debit,Bank transfer fee
+TXN038,Temi Adesanya,07031234567,"NGN 95,000",2025-12-15,credit,Consulting retainer
+TXN039,Rotimi Adebayo,+2348051111111,"(45,500)",15/12/2025,debit,Overpayment refund
+TXN040,Chidinma Okeke,09012345678,₦480000,2025-12-20,credit,Annual membership renewal
+TXN002,Ngozi Adeyemi,+2347051234567,"NGN 30,000",2025-06-01,debit,Office supplies purchase
+TXN041,Abdullahi Musa,08021111234.0,"₦1,050,000",December 20 2025,credit,Construction contract
+TXN042,Olabisi Adeyemi,07041111234,"(8,500)",20-Dec-2025,debit,Late payment surcharge
+TXN043,Precious Eze,08051234568,N 200000,2025-12-28,credit,Year-end bonus disbursement
+TXN044,Festus Obi,0705-111-2345,₦67000,28/12/2025,debit,Vendor payment
+TXN045,Chinwe Okonkwo,invalid_phone_number,"₦14,000",,credit,Unscheduled cash deposit

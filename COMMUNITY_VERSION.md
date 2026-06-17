@@ -60,8 +60,8 @@ Everything in the Community Edition, plus:
 
 ## How to upgrade
 
-<!-- TODO: Replace GUMROAD_LINK_HERE with your Gumroad product URL before publishing. -->
-The Pro Edition is available at: GUMROAD_LINK_HERE
+<!-- TODO: Replace GUMROAD_LINK_COMING_SOON with your Gumroad product URL before publishing. -->
+The Pro Edition is available at: GUMROAD_LINK_COMING_SOON
 
 After purchase you will receive a zip file containing the complete Pro Edition
 directory. Unzip it, install the same `requirements.txt`, and run the pipeline

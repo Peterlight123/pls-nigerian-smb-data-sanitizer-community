@@ -22,8 +22,8 @@ from src.logger import get_logger
 _DEFAULT_LOG_DIR = Path("logs")
 _DEFAULT_OUTPUT_DIR = Path("data") / "processed"
 
-# TODO: Replace GUMROAD_LINK_HERE with your Gumroad product URL before publishing.
-_GUMROAD_LINK = "GUMROAD_LINK_HERE"
+# TODO: Replace GUMROAD_LINK_COMING_SOON with your Gumroad product URL before publishing.
+_GUMROAD_LINK = "GUMROAD_LINK_COMING_SOON"
 
 _COMMUNITY_NOTICE = f"""\
 

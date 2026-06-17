@@ -15,8 +15,8 @@ The Pro Edition includes enterprise-scale example datasets, a dataset
 generator, a benchmark suite, extended documentation, and a commercial-ready
 package.
 
-<!-- TODO: Replace GUMROAD_LINK_HERE with your Gumroad product URL before publishing. -->
-Pro Version: GUMROAD_LINK_HERE
+<!-- TODO: Replace GUMROAD_LINK_COMING_SOON with your Gumroad product URL before publishing. -->
+Pro Version: GUMROAD_LINK_COMING_SOON
 
 ---
 
@@ -156,8 +156,8 @@ This project may be used freely in personal and commercial projects.
 
 ## Pro Edition
 
-<!-- TODO: Replace GUMROAD_LINK_HERE with your Gumroad product URL before publishing. -->
-The Pro Edition is available at: GUMROAD_LINK_HERE
+<!-- TODO: Replace GUMROAD_LINK_COMING_SOON with your Gumroad product URL before publishing. -->
+The Pro Edition is available at: GUMROAD_LINK_COMING_SOON
 
 See `COMMUNITY_VERSION.md` for a full description of what the Pro Edition
 includes and how to upgrade.

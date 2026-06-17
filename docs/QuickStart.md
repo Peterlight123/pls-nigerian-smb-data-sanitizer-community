@@ -126,5 +126,5 @@ python -m unittest tests/test_pipeline.py -v
 The Pro Edition includes enterprise-scale datasets, a dataset generator,
 a benchmark suite, and extended documentation.
 
-<!-- TODO: Replace GUMROAD_LINK_HERE with your Gumroad product URL before publishing. -->
-Pro Version: GUMROAD_LINK_HERE
+<!-- TODO: Replace GUMROAD_LINK_COMING_SOON with your Gumroad product URL before publishing. -->
+Pro Version: GUMROAD_LINK_COMING_SOON
